@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use MuseAi-GBA, please cite it as below."
-title: "MuseAi-GBA: Pokemon Muse v0.5 (PokeMuse / PK-Ai)"
+title: "MuseAi-GBA: Pokemon Muse v0.5.2 (PokeMuse / PK-Ai)"
 abstract: >-
   Pokemon Muse is a Black dystopian future rebuild of Pokemon FireRed (USA),
   delivered as an IPS patch only. No ROM is included; users apply the patch
   to their own clean copy of the base game.
 authors:
   - name: "MuseAiBot"
-version: "0.4"
+version: "0.5.2"
 date-released: "2026-12-26"
 license: MIT
 keywords:

@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5
+# Pokemon Muse v0.5.2
 
 Also called PokeMuse. Short name: PK-Ai.
 
@@ -21,14 +21,14 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5, 1,582,030 bytes, SHA256 f7b12772c39af57270c7bf62b494dc3c23daba813a8c6dd5d2d4874ec17dc9db.
-  Standalone clean-to-v0.5 patch. Do not stack it on v0.4.
+- The patch file for v0.5.2, 1,706,219 bytes, SHA256 4fefa55754954cb9a189151a3dbf0c5b61717a2a7c173e7623f1cef07f15f143.
+  Standalone clean-to-v0.5.2 patch. Do not stack it on v0.4, v0.5, or v0.5.1.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.2 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -316,6 +316,37 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.2: phone, PIXIE, cultures, police and rangers
+
+- SMARTPHONE bag USE opens MUSE PHONE: autumn home, then a real 3x3 app
+  grid, MAP, BANK, DELIVERY, RIDES, WEATHER, NEWS, MSGS, GYM, CAMERA.
+  MAP opens Town Map and returns, BANK shows money, NEWS rotates Black
+  news, GYM counts badge flags, the rest show live script screens and
+  loop home. B exits.
+- FAIRY renamed to PIXIE everywhere found in ROM text, 21 encoded
+  replacements, type pill redrawn PIXIE. STAR SWIFT, CUTE SMOOCH and
+  CUTE CHARM show PIXIE pills; TWINMAW is STEEL / PIXIE.
+- 25 Muse4 front sprites integrated into slots 252-276: DRONIVER plus
+  24 new evolutions. Back sprites palette-remapped to the new fronts,
+  shiny palettes hue-shifted. 13 modern item icons redrawn.
+- 10 Kanto towns tinted by culture accent, autumn palette kept:
+  Pallet Haitian, Viridian Jamaican, Pewter Ghanaian, Cerulean
+  Senegalese, Lavender Gullah, Vermilion Afro-Brazilian, Celadon
+  Nigerian, Fuchsia Ethiopian, Cinnabar Afro-Latino, Saffron African
+  American. Black news in phone NEWS and Pallet home TV.
+- 7 empty houses converted: Celadon Police HQ, Vermilion police
+  substation, Fuchsia Black Rangers Protection Station, Pewter worship
+  hall, One Island prayer house, Five Island church, Six Island
+  mosque/reading room. 16 NPCs, 50 texts, 46 scripts, signs, Jenny,
+  desk officer, corrupt officer battle, Black rangers, white patrol
+  vigilante battle. Victim speaks first, no slur words in dialogue.
+- Carries v0.5.1: Pokedex expanded to No.411 (24 new evolutions are
+  No.388-411, DRONIVER No.387), autumn/Thanksgiving palette across
+  67 tileset blocks, UI and battle backgrounds, 3,999 colors changed.
+- Diff vs v0.5.1 internal: 134,648 bytes. Full detail and honest
+  limits in `docs/V052-RECEIPT.md`, screenshots `images/v052-*.png`
+  plus montages, index in `docs/V052-PROOF.md`.
+
 ## Known limits, honest list
 
 - DRONIVER has a Pokedex page in v0.5: No.387, DELIVERY POKEMON, needs
@@ -325,10 +356,21 @@ clean copy of the game and apply the IPS patch to it.
   shows No. ???. Prepared dex data sits in free space for a decomp
   dex-expansion build. DRONIVER and new-evolution cries reuse the Unown
   cry by game code.
-- Fairy type is live and damaging in v0.5: STAR SWIFT, CUTE SMOOCH and
-  CUTE CHARM deal Fairy special damage. Sweet Kiss and Charm are no
-  longer pure status moves. No Fairy TM, tutor entry or learnset
-  additions; Hidden Power and Conversion still cannot produce Fairy.
+- PIXIE type (renamed from Fairy in v0.5.2) is live and damaging:
+  STAR SWIFT, CUTE SMOOCH and CUTE CHARM deal PIXIE special damage.
+  No PIXIE TM, tutor entry or learnset additions; Hidden Power and
+  Conversion still cannot produce PIXIE.
+- Phone apps are real navigable script UI, not full graphical phone
+  screens. Muse4 back, shiny and party-icon sprites are still owed;
+  integrated fronts only. Item icons are crude in places.
+- Town culture identity is palette plus phone/TV text plus design
+  docs, not a full dialogue/sign/quest/gym rewrite yet. Town names
+  not renamed. Sevii culture tints not implemented.
+- Police limits: Jenny uses Woman2 overworld graphics; corrupt
+  officer battle reuses Rocket grunt trainer 372 (class/name/pic are
+  Rocket); white patrol vigilante reuses Ranger Logan trainer 595
+  with a shared defeated flag. Gym app badge count read 0 in proof
+  state; badge flag offset needs recheck.
   Curse is Ghost type.
 - Every evolution in v0.5 is plain level, including stone, friendship,
   trade and Clamperl branches. Branched species reach later branches by
@@ -380,6 +422,23 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.2
+
+Patch `pokemon-muse-v0.5.2.ips`, 1,706,219 bytes, SHA256 4fefa55754954cb9a189151a3dbf0c5b61717a2a7c173e7623f1cef07f15f143.
+Standalone clean-to-v0.5.2, do not stack. Real MUSE PHONE app grid,
+FAIRY renamed PIXIE, 25 Muse4 fronts, 13 item icons, 10 culture
+towns, Black news, police/rangers/worship conversions. Carries
+v0.5.1 dex No.388-411 and autumn palette. Detail
+`docs/V052-RECEIPT.md`. Patch only, no ROM.
+
+### v0.5.1
+
+Patch 1,611,698 bytes, SHA256
+e3958df6da01e6402bc917a30e0feb0cf1cb38c5aae9bdb6ee8685de0b392cae.
+Dex expansion to No.411, autumn palette. Local patch only, never a
+separate repo release; superseded by v0.5.2. Detail
+`docs/V051-RECEIPT.md`.
 
 ### v0.5
 

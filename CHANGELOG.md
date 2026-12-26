@@ -11,6 +11,31 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-26
+
+Patch: `pokemon-muse-v0.5.2.ips`, 1,706,219 bytes, SHA256
+`4fefa55754954cb9a189151a3dbf0c5b61717a2a7c173e7623f1cef07f15f143`.
+Standalone clean-to-v0.5.2 patch; do not stack on v0.4, v0.5, or
+v0.5.1. Diff vs v0.5.1 internal 134,648 bytes, Flips round trip
+byte-identical in builder. Real MUSE PHONE 3x3 app grid (MAP, BANK,
+DELIVERY, RIDES, WEATHER, NEWS, MSGS, GYM, CAMERA), FAIRY renamed
+PIXIE (21 text replacements, pill redrawn), 25 Muse4 front sprites
+(DRONIVER + 24 evolutions), 13 modern item icons, 10 Kanto towns
+tinted by culture accent, Black news, 7 houses converted to police
+HQ/substation, Black Rangers station and worship halls (16 NPCs,
+50 texts, 46 scripts). Carries v0.5.1 below. Full detail
+`docs/V052-RECEIPT.md`, screenshots `images/v052-*.png` and
+montages, `docs/V052-PROOF.md`. Patch only, no ROM.
+
+## [0.5.1] - 2026-12-26
+
+Patch: `pokemon-muse-v0.5.1.ips`, 1,611,698 bytes, SHA256
+`e3958df6da01e6402bc917a30e0feb0cf1cb38c5aae9bdb6ee8685de0b392cae`.
+Local patch, superseded by v0.5.2, no separate repo release.
+Pokedex expanded 387 to 411 (new evolutions No.388-411, No.??? fixed),
+autumn/Thanksgiving palette, 3,999 colors. Detail
+`docs/V051-RECEIPT.md`. Patch only, no ROM.
+
 ## [0.5] - 2026-12-26
 
 Patch: `pokemon-muse-v0.5.ips`, 1,582,030 bytes, SHA256
