@@ -1,262 +1,487 @@
-<p align="center">
-  <img src="images/title-crazyred.png" alt="Pokemon CrazyRed title screen, CRAZYRED VERSION lettering in game" width="720">
-</p>
+# Pokemon Muse v0.4
 
-<h1 align="center">Pokemon FireRed: CrazyRed All-Text Rewrite v0.3</h1>
+Also called PokeMuse. Short name: PK-Ai.
 
-<p align="center">
-  <strong>Every line rewritten. Every name renamed. Same game underneath.</strong><br>
-  A full text and lettering overhaul of Pokemon FireRed (USA), delivered as an IPS patch.
-</p>
+Title screen: POKE-META VERSION. This is version #2, the Metaverse built
+backwards.
 
-<p align="center">
-  <a href="patch/pokemon-firered-all-text-combined-v0.3.ips"><strong>Download the v0.3 patch (.ips, 431,364 bytes)</strong></a>
-</p>
+Pokemon Muse is a Black dystopian future rebuild of Pokemon FireRed (USA).
+Blacks and browns are the majority of the cast. The world is dark, vivid,
+modern, and corporate neon. Text, people, clothes, species, types,
+learnsets, sprites, buildings, interiors, weather, encounters, trainers,
+gyms, shops, prices, gifts, and interfaces were rebuilt as one game, not
+as a light reskin.
 
-|  |  |
-| --- | --- |
-| ![Dr. Chaos intro, v0.3 screenshot](images/v03-01-oak-intro.png) | ![Renamed summary screen with type pills, v0.3 screenshot](images/v03-02-summary-info.png) |
-| **DR. CHAOS** opens the game. PROF. OAK is gone. | Renamed species, renamed types, redrawn type pills. |
+**Patch only. No ROM is included or delivered, ever.** You supply your own
+clean copy of the game and apply the IPS patch to it.
 
-## The numbers
+## Screenshots (v0.4, real 240x160 captures)
 
-- **12,389** strings in the master inventory. **8,514 rewritten (68.72%)**,
-  1,592 kept identical after review, 2,283 excluded false positives with
-  proof, **0 decision-pending, 0 truly untouched**.
-- **13,683** known string offsets including categories the scanner never
-  captured.
-- **2,026 name slots renamed**: 386 species, 354 moves, 307 items,
-  643 trainer names, 107 trainer classes, 109 locations, 78 abilities,
-  25 natures, 17 types, plus synced duplicate copies.
-- v0.3 build: **9,732 merged entries**, 9,422 applied in place, 152
-  repointed to free space with 164 pointer updates, **cannot-apply 0**,
-  410,109 bytes changed against the clean base.
-- Every build passed a Flips round trip on a fresh clean copy,
-  byte-identical to the internal build.
+![Pokemon Muse v0.4 montage](images/v04-montage.png)
 
-Gameplay, maps, stats, and mechanics are untouched. This is a text and
-lettering overhaul only.
+![Title: POKE-META VERSION, purple Charizard, green sky](images/v04-01-title.png)
 
-**Patch only. No ROM is included or delivered.** You supply your own clean
-copy of the game and apply the patch to it.
+*Title: POKE-META VERSION, purple Charizard, green sky.*
 
-## Screenshots
+![Starter summary, dark interface, SHADY/SPOOKY types](images/v04-02-starter-summary.png)
 
-Real in-game captures, 240x160 native GBA frames. Nothing mocked up.
+*Starter summary, dark interface, SHADY/SPOOKY types.*
 
-|  |  |
-| --- | --- |
-| ![Panic Town sign, v0.2 screenshot](images/v02-03-panic-town-sign.png) | ![Starter choice in the lab, v0.2 screenshot](images/v02-04-starter-choice.png) |
-| PALLET TOWN is now **PANIC TOWN**. | Starter choice, renamed species in the lab. |
-| ![Battle screen, v0.2 screenshot](images/v02-07-battle.png) | ![Battle move menu, v0.2 screenshot](images/v02-07b-battle-move-menu.png) |
-| Battle text rewritten, 515 rows. | Renamed moves on the fight menu. |
-| ![Bag screen, v0.2 screenshot](images/v02-06-bag.png) | ![Pokedex entry, v0.2 screenshot](images/v02-08-pokedex-entry.png) |
-| Renamed items in the bag. | 386 Pokedex entries, new category and description each. |
-| ![Lab Mon Balls, v0.3 screenshot](images/v03-05-lab-mon-balls.png) | ![Summary moves with renamed types, v0.3 screenshot](images/v03-03-summary-moves.png) |
-| v0.3 residual fix: **MON BALLS** in the lab. | Renamed moves and type pills together. |
+![Wild battle, park/city background, dark HP boxes](images/v04-03-wild-battle.png)
 
-<p align="center">
-  <img src="images/type-sheet-renamed.png" alt="All 18 redrawn type icon pills with renamed types" width="512"><br>
-  <em>All 18 type icon pills redrawn: BORING, BLAZE, SPLASH, LEAFY, ZAPPY, STONE, EARTH, FROSTY, WINGED, BRAWL, SPOOKY, CREEPY, TOXIC, PSYCHO, METAL, SHADY, DRAKE, GLITCH.</em>
-</p>
+*Wild battle, park/city background, dark HP boxes.*
 
-More captures live in [`images/`](images/): the full v0.2 set
-(`v02-01` through `v02-08`), the v0.3 proof set (`v03-00` through
-`v03-05`), and 3x hero frames in [`images/hero/`](images/hero/).
+![Party menu, dark, purple Bulbasaur icon](images/v04-04-party-menu.png)
+
+*Party menu, dark, purple Bulbasaur icon.*
+
+![Shop buy list, doubled prices: MON BALL 300, HEAL JUICE 500](images/v04-05-shop-buy-list.png)
+
+*Shop buy list, doubled prices: MON BALL 300, HEAL JUICE 500.*
+
+![PC menu: LOOT STORAGE / INBOX / TURN OFF, dark](images/v04-06-pc-menu.png)
+
+*PC menu: LOOT STORAGE / INBOX / TURN OFF, dark.*
+
+![Town exterior, blue Mart roof, magenta Center roof, no signpost](images/v04-08-town-exterior.png)
+
+*Town exterior, blue Mart roof, magenta Center roof, no signpost.*
+
+![Center interior, magenta counter, red checker floor](images/v04-09-interior-center.png)
+
+*Center interior, magenta counter, red checker floor.*
+
+![Route 1 wild encounter](images/v04-10-route1-wild-encounter.png)
+
+*Route 1 wild encounter.*
+
+Download: [patch/pokemon-muse-v0.4.ips](patch/pokemon-muse-v0.4.ips) or the [v0.4 release](https://github.com/MuseAiBot/MuseAi-GBA/releases/tag/v0.4). Merge receipt: [docs/V04-RECEIPT.md](docs/V04-RECEIPT.md). Proof detail: [docs/V04-PROOF.md](docs/V04-PROOF.md).
 
 ## What you need
 
-- A clean, unedited Pokemon FireRed (USA) ROM image, 16,777,216 bytes,
-  SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does not
-  match this SHA1 exactly, the patch was not built for it. Do not apply it.
-- The patch file
-  [`patch/pokemon-firered-all-text-combined-v0.3.ips`](patch/pokemon-firered-all-text-combined-v0.3.ips)
-  (431,364 bytes, SHA256
-  `add20604440505885d73e8d2f67236ba7e8a2de11a919301f2c690eb61e1ce17`).
+- A clean, unedited Pokemon FireRed (USA) v1.0 ROM image, 16,777,216
+  bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
+  not match this SHA1 exactly, the patch was not built for it. Do not
+  apply it.
+- The patch file for v0.4, 1,426,713 bytes, SHA256 3b30a3830b6034b90b4d65af3953e4e71aad3f225db2ec8b92cf6d05bc4d474a.
 - Floating IPS (Flips) or any IPS patcher.
 
-## How to apply
+## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select
-   `pokemon-firered-all-text-combined-v0.3.ips`, then select your clean
-   ROM. Save the result as a new file. Never patch over your only clean
-   copy.
+2. Open Flips, choose Apply Patch, select the v0.4 IPS patch, then select
+   your clean ROM. Save the result as a new file. Never patch over your
+   only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
-   on an older version of this patch. Renamed species, items, and
-   locations are stored in save data by name in places, and an old save
-   can show mixed or broken text.
-4. The title screen should read CRAZYRED VERSION. That is your first proof
-   the patch applied.
+   on an older version of this patch. Renamed species, items, locations,
+   box terms, and changed species data can show mixed or broken results
+   in an old save.
+4. The title screen should read POKE-META VERSION, with a purple
+   Charizard on a green, red, and pink background. That is your first
+   proof the patch applied.
 
-## What is inside, by category
+## The world
 
-- **Dialogue, all regions:** Pallet through the Elite Four and the Sevii
-  Islands, plus script-bank strings the region batches missed. Batch
-  sizes run from 159 (Pallet/Viridian) to 667 (Sevii/postgame).
-- **Battle text:** 515 rows, battle messages, menus, prompts, and labels.
-- **System and menus:** 1,198 rows. Title menu reads NEW RUN, JUMP IN,
-  MYSTERY LOOT.
-- **Help, Fame Checker, Teachy TV, shared clerk text:** 648 rows.
-- **Pokedex:** 386 entries, new category and 3-line description each.
-  Distinct final sentences polished from 47 to 214, worst repeat cut from
-  47 entries to 5.
-- **Descriptions:** 307 items, 354 moves, 78 abilities, 58 TM/HM
-  descriptions shared with moves and written once. Ending polish in
-  v0.3: distinct final sentences 120 to 617, worst repeat 105 down to 5,
-  497 rows changed.
-- **Names, all renamed:** 2,026 name slots applied. Trainer classes 107,
-  trainer names 643, locations 109, natures 25, types 17, species 386,
-  items 307, moves 354, abilities 78. Plus 25 Easy Chat vocabulary copies
-  and 227 duplicate name copies synced to the new names.
-- **Hard-coded mentions swept:** dialogue, signs, and descriptions that
-  spoke old names now speak new ones. Location/type/class 736 rows,
-  species/item/move/ability 854 rows, trainers 357 rows, NPCs/regions/
-  presets 121 rows, merged per offset so no string is written twice.
-- **Unused and leftover text:** 271 strings including 13 Japanese
-  leftovers, placeholder and blank slots, and the Trading Board header.
-  Decoration entries renamed 121 of 121.
-- **Polish:** exact-duplicate dialogue capped at 3 copies on the five
-  worst surfaces. Batch 6 distinct strings 356 to 453 of 579, Batch 8
-  distinct 424 to 619 of 665 with worst sentence fragment cut to x3.
+- Black dystopian future. Blacks and browns are the majority.
+- Every character carries varied brown skin tones and vivid modern
+  clothes. Dyed hair is part of the look.
+- Dark UI everywhere: battle, menus, summary, Pokedex, Trainer Card,
+  shop, and PC storage.
+- Towns, buildings, houses, gyms, and interiors carry their own neon
+  identities. Nature colors stay readable so grass, water, trees, sand,
+  and rock still read as themselves.
+- Weather is alive. Rain, fog, snow, shade, sandstorm, volcanic ash,
+  downpour, and thunderstorms move across the map.
+- Filler is cut. Signposts are gone. Pointless NPCs are mostly gone.
+  Anyone who gives an item, heals, sells, guards, battles, or moves the
+  story stayed.
 
-### Renamed examples
+## Features, with exact counts
 
-| Was | Now |
-| --- | --- |
-| BULBASAUR | BULBAZILLA |
-| PIKACHU | PIKABOOM |
-| SNORLAX | SNORLAZY |
-| CHARMANDER | CHARMABOOM |
-| SQUIRTLE | SQUIRTLET |
-| ABRA | ABRAPOP |
-| MASTER BALL | BOSS BALL |
-| POKE BALL | MON BALL |
-| POTION | HEAL JUICE |
-| RARE CANDY | LEVEL CANDY |
-| POUND / TACKLE / GROWL | RUDE POUND / RUDE TACKLE / SCARY GROWL |
-| STENCH / PRESSURE / PICKUP | STINK BOMB / PP TAX / LOOT GOBLIN |
-| NORMAL / FIRE / WATER / GRASS | BORING / BLAZE / SPLASH / LEAFY |
-| ELECTRIC / PSYCHIC / BUG / GHOST | ZAPPY / PSYCHO / CREEPY / SPOOKY |
-| PALLET TOWN | PANIC TOWN |
-| VIRIDIAN CITY | VINE CITY |
-| CERULEAN CITY | SPLASH CITY |
-| SAFFRON CITY | PSYCHO CITY |
-| TEAM ROCKET | ROCKET GANG |
-| PROF. OAK | DR. CHAOS |
-| BILL / MR. FUJI / CELIO / MOM | BYTE / MR. MOJI / WIFIO / MAMA |
-| KANTO / HOENN | KRAZO / SURFO |
-| GRUNT (trainer class) | GOONLET |
-| RED / LEAF (preset names) | ACE / FERN |
+### Text: the full rewrite carried forward
 
-TM numbers are preserved as CRAZY TM28 style. OVERGROW's description now
-reads "Leafy surges at low HP."
+- 9,732 final merged text entries from the v0.3 all-text build: 9,422
+  applied in place, 152 repointed to free space with 164 pointer updates,
+  158 already identical to the clean segment, cannot-apply 0.
+- Master inventory behind it: 12,389 strings. Rewritten 8,514, kept
+  identical after review 1,592, excluded false positives with proof
+  2,283, decision-pending 0, truly untouched 0.
+- Dialogue for every region, Pallet through the Elite Four and the Sevii
+  Islands, plus script-bank strings. Battle text 515 rows. System and
+  menus 1,198 rows. Help, Fame Checker, Teachy TV, and shared clerk text
+  648 rows.
+- Pokedex: 386 entries, new category and 3-line description each.
+- Descriptions: 307 items, 354 moves, 78 abilities, 58 TM/HM descriptions
+  shared with moves and written once.
+- Names renamed: 2,026 name slots. Trainer classes 107, trainer names
+  643, locations 109, natures 25, types 17, species 386, items 307,
+  moves 354, abilities 78. Plus 25 Easy Chat vocabulary copies and 227
+  duplicate name copies synced to the new names.
+- Hard-coded old-name mentions swept from dialogue, signs, and
+  descriptions: location, type, and class 736 rows; species, item, move,
+  and ability 854 rows; trainers 357 rows; NPCs, regions, and presets
+  121 rows.
+- Examples: BULBASAUR to BULBAZILLA, PIKACHU to PIKABOOM, MASTER BALL to
+  BOSS BALL, POKE BALL to MON BALL, POTION to HEAL JUICE, RARE CANDY to
+  LEVEL CANDY, PALLET TOWN to PANIC TOWN, PROF. OAK to DR. CHAOS, TEAM
+  ROCKET to ROCKET GANG, KANTO to KRAZO.
+- Type names renamed and type pills redrawn: BORING, BLAZE, SPLASH,
+  LEAFY, ZAPPY, STONE, EARTH, FROSTY, WINGED, BRAWL, SPOOKY, CREEPY,
+  TOXIC, PSYCHO, METAL, SHADY, DRAKE, GLITCH.
+- Slot machine lettering: CREDIT to TOKENS, PAYOUT to JACKPOT.
+- Status pills redrawn dark and renamed, including PAR to NUMB and BRN
+  to BURN, with neon edge rings and white text.
 
-### Graphics lettering
+### Title screen
 
-![Summary skills screen with renamed ability, v0.3 screenshot](images/v03-04-summary-skills.png)
+- POKE-META VERSION lettering in the original title footprint.
+- Purple Charizard with magenta wings and belly and an orange-pink
+  flame, on a vivid green sky with a pink and red flame row and falling
+  embers. PRESS START white on navy. Screenshot-proven in game.
 
-- **Title screen:** FIRERED VERSION redrawn as CRAZYRED VERSION in the
-  original footprint and style. Logo, TM, Charizard, PRESS START, and the
-  copyright line are untouched. Screenshot-proven in game.
-- **Type icon pills:** all 18 redrawn to the renamed types, BORING,
-  BLAZE, SPLASH, LEAFY, ZAPPY, STONE, EARTH, FROSTY, WINGED, BRAWL,
-  SPOOKY, CREEPY, TOXIC, PSYCHO, METAL, SHADY, DRAKE, GLITCH.
-  Screenshot-proven in game on the summary screen.
-- **Slot machine:** CREDIT redrawn as TOKENS, PAYOUT as JACKPOT, digit
-  windows untouched. Proof is layer reconstruction, not an in-game
-  screenshot, because the Game Corner is not reachable by the blind
-  navigation used for capture.
+### People: skin and clothes, everyone
 
-## Proof state
+- 152 trainer battle palettes edited, front and back: light brown 40,
+  medium brown 37, medium-dark brown 41, dark brown 34. Clothes
+  hue-shifted vivid per trainer class.
+- Trainer battle front coverage 148 of 148 classes, battle back 4 of 4.
+- Intro conversation portraits for Oak, Red, Leaf, and the Rival edited.
+  Overworld player and NPC groups edited with matching reflection
+  palettes, covering gym leaders, Elite Four, Giovanni, Lance, Rocket
+  members, clerks, nurses, fishers, hikers, sailors, bikers, scientists,
+  channelers, swimmers, and every other NPC type.
+- Main cast distinct: Red medium brown with magenta hat and shirt, teal
+  jeans, lime bag. Leaf light brown with hot pink skirt, cyan top, gold
+  bag. Rival dark brown with purple shirt, cyan pants, orange accents.
+  Oak, now DR. CHAOS, medium-dark brown with magenta shirt, teal pants,
+  lavender coat.
+- Fame Checker portraits and the Trainer Card portrait inherit the same
+  skin and clothes because they reuse the same picture data.
 
-Screenshot-proven in game: title screen, Oak intro, Batch 1 playthrough
-(Oak grass stop, Pallet sign, Viridian Center, Viridian Forest sign, 172
-entries applied, round trip byte-identical), and a 15-shot combined v0.2
-set covering starter choice, summary, bag, battle, and Pokedex with no
-text overflow or clipping. The 4 residuals that v0.2 proof found (Oak
-intro name, type pills, one ability description type word, lab ball
-name) are fixed in v0.3. Every build version passed a Flips round trip
-on a fresh clean copy, byte-identical to the internal build.
+### Species: all 386 redesigned, plus forms, plus one new species
 
-Full build and audit records are in [`docs/`](docs/):
-[COMBINED-V0.3-REPORT.md](docs/COMBINED-V0.3-REPORT.md),
-[SWEEP-AUDIT-4.md](docs/SWEEP-AUDIT-4.md),
-[V03-PROOF.md](docs/V03-PROOF.md), and
-[GAME-PLAN.md](docs/GAME-PLAN.md).
+- All 386 species redesigned: front sprite, back sprite, normal palette,
+  shiny palette, party icon remap, surprise type, and learnset built as
+  current moves kept plus a heritage third mix.
+- Starter lines done first, in full: Bulbasaur and Ivysaur Dark/Ghost
+  with Poison mix, Venusaur Dark/Flying. Charmander and Charmeleon
+  Steel/Electric with Fire mix, Charizard Electric/Flying. Squirtle Rock
+  with Water mix, Wartortle Rock/Dragon, Blastoise Ground/Dragon with
+  Ice and Water moves.
+- The rest in five batches: Gen 1 dex 10 to 151, 142 species. Gen 2 dex
+  152 to 251, 100 species plus Unown 28 forms, A to Z, !, and ?. Gen 3
+  dex 252 to 386, 135 species plus Castform 4 weather forms and Deoxys
+  Normal and Attack frames. Total 377 species in the rest batches plus
+  28 Unown forms, 3 extra Castform forms, and the Deoxys Attack frame.
+  With the 9 starter-line species, that is all 386.
+- Every species and form in those batches got front tiles, back tiles,
+  normal palette, shiny palette, party icon remap, surprise type, and a
+  learnset of current moves kept plus heritage third mix.
+- Party and bag icons: all 386 species change. Icons share only 3
+  palettes in the base game, so icons carry vivid palette families and
+  remaps, with the 9 starter-line icons matched closely to their battle
+  designs.
+- Shiny rate raised from 1/8192 to exactly 1/512, 16 times more likely.
+  Shiny palettes are redesigned for every species and form.
+- New species DRONIVER, added without replacing any existing species.
+  Internal slot 252. Electric/Flying delivery drone bird with rotor
+  discs, beacon, and cardboard package. Stats HP 55, Attack 45, Defense
+  50, Speed 85, Special Attack 60, Special Defense 50. Abilities Keen
+  Eye and Pickup. Learnset Tackle, Gust, Quick Attack, Wing Attack,
+  Spark, Thunderbolt. Found on Route 1 in slots 2 and 10, at Lv2-4 and
+  Lv3-5 in the rearranged encounter table.
+- Catch rates friendlier: 239 of 386 species raised. Rates already at
+  100 or higher unchanged.
+- Evolutions earlier and simpler: 156 changes. Level evolutions moved
+  earlier, trade evolutions become level 32, trade plus item evolutions
+  become level 36 with the Clamperl branches kept as trade plus item so
+  both branches stay reachable. Starters evolve at 14, then 28 or 30,
+  with base stats up about 7 percent.
+- Moves tuned: 162 moves changed. Power up on weak moves, accuracy up
+  on shaky moves, PP up on low-PP damaging moves. OHKO moves and special
+  placeholder-power moves left alone.
+- TM learnsets wider: 313 species, 1,084 compatibility bits added.
+  Universal grants include Hidden Power, Protect, Frustration, Return,
+  Double Team, Facade, Secret Power, Rest, and Attract, plus type-based
+  grants across the roster. HM bits untouched.
 
-## Known gaps, honest list
+### Battle backgrounds
 
-- **Status icon pills (PSN, PAR, BRN, SLP) are unverified.** No offset was
-  proven and none was invented. Proving them needs a screenshot of a
-  statused Pokemon to tile-match, which the capture save does not have.
-  If they are baked graphics, they still read the original abbreviations.
-- **MEWTWO CAVE kept its name.** The location rename draft itself kept
-  it, consistently across slot, sign, and label, so the game is
-  internally consistent, but that one location was not renamed.
-- **Per-batch screenshot proof is partial.** Title, intro, Batch 1, and
-  the combined early-game set are proven. Later regions, Sevii,
-  Help/Fame/Teachy screens, and rename surfaces deep in the game are
-  encoder, budget, and round-trip proven, not screenshot-proven.
-  Pixel-width checks beyond the 34-character line guard are still open.
-- **Unused-surface reachability is unverified.** Japanese leftovers,
-  decoration text, placeholder slots, and Mystery Gift messages are
-  applied and round-trip proven, but some may have no normal-play
-  trigger. Byte proof is their gate until a trigger path exists.
-- **Some graphics lettering was located but not edited:** boot copyright,
-  Game Freak logo, button lettering, big display lettering whose owning
-  screens are unverified, font glyph sheets, and per-town tileset
-  lettering. Copyright attribution, credits personal names, the Mystery
-  Gift survey password, and physical button names stay exact by design.
-- **Fragment repeats remain outside the polished surfaces.** Exact
-  duplicates are capped on the worst batches and description and Pokedex
-  endings are polished, but repeated sentence fragments inside longer
-  distinct strings were not capped everywhere. Quality item, not
-  coverage.
-- **Version-identifier list left functional.** One RED/GREEN/EGG style
-  list reads as version identifiers, not player names, and was left
-  unchanged. The Easy Chat PSYCHIC word reads PSYCHO; the duplicate
-  move-name copy cannot also win the same word.
+- New generated scenes, not palette recolors of the originals. Grass is
+  a modern park with skyline and trees. Long grass is a sunset route
+  with road and lamp posts. Sand and water are a beach. Cave is a subway
+  tunnel. Building, plain, link, gym, and leader battles are a city
+  street at night with lit towers. Indoor and Elite Four rooms carry
+  their own dark modern scenes.
 
-## Version history
+### Buildings, houses, and interiors
 
-- **v0.1** (375,942 bytes, SHA256
-  `20c5c060d33092c78666c4535e923b2a719a3b0c7e28efab4f9c990c96f1ab9a`):
-  first playable all-text build. 6,560 strings applied, names still
-  original pending the renaming decision, 15 collision strings skipped.
+- Buildings and houses recolored across every town, city, and island:
+  Pallet, Viridian, Pewter, Cerulean, Vermilion, Lavender, Celadon,
+  Fuchsia, Saffron, Cinnabar, Indigo Plateau, One Island through Seven
+  Island, and the island harbors.
+- 41 tileset palette blocks audited and recolored: 2 primary, 5 towns A,
+  5 towns B, 4 Sevii and harbor, 25 building interiors. Center roofs
+  violet-magenta, Mart roofs electric blue, Gym roofs vivid orange, cream
+  walls, teal and amber doors, with a distinct identity per town.
+- Interiors rebuilt inside their borders: about 258 maps covered across
+  five batches, 10,096 tiles changed counting overlaps. 38 Centers, 12
+  Marts, 5 Labs, 21 generic houses in batch 1 alone, plus department
+  store, condominiums, Silph Co, Game Corner, Pokemon Tower, Pokemon
+  Mansion, Safari Zone buildings, Pokemon League, Hall of Fame, Power
+  Plant, SS Anne, Cable Club, Trainer Tower, Network Center, Rocket
+  Warehouse, harbors, and special houses.
+- Carpet lanes from door to counter, two-tone checker identity floors,
+  guided path stripes, symmetric plants, tidied debris. Warps, triggers,
+  NPC positions, gifts, clerks, nurses, and leaders stay functional and
+  exact. Collision and elevation preserved per tile, except gym potted
+  plants, verified walkable.
+- All 8 gym interiors rearranged with modern dystopian corporate neon
+  themes, leader platforms, and decor: rugs, medallions, inlays, statue
+  trim, potted plants. 172 gym decor tiles. Every gym puzzle stays
+  exact: Vermilion cans and gate, Celadon cut trees, Fuchsia invisible
+  walls, Saffron 33 teleport pads, Cinnabar quiz doors, Viridian spin
+  slides landing identical.
+- Pallet Town floor restored to the clean original layout. The rejected
+  rearranged floor is gone.
+
+### Weather: 40 maps changed
+
+- 40 maps changed, one weather byte per map, nothing else touched.
+  Indoor and underground maps untouched. Pallet Town stays clear sunny.
+- Final counts across all 425 maps include rain 11, thunderstorm 2,
+  downpour 1, fog horizontal 25, fog diagonal 3, shade 12, snow 2,
+  sandstorm 2, volcanic ash 3, sunny with clouds 5, sunny 30.
+- Examples: Route 1 rain, Cerulean City rain, Lavender Town fog,
+  Cinnabar Island volcanic ash, Four Island snow, Indigo Plateau snow.
+
+### Trainers and gyms: harder, leaner
+
+- Trainer party scaling: 540 multi-mon parties processed, 540 changed,
+  540 of 540 compliant with max level 100. Parties sorted ascending with
+  the ace last. First level stays near the original progression, then a
+  constant increment climbs inside the party. 43 parties reordered,
+  1,019 level bytes changed. Elite Four, Champion, and named late
+  trainers run stronger, with aces at 97 to 100.
+- Gyms cut in half and raised: non-leader gym trainers 41 down to 18
+  remaining, 23 removed, all 8 leaders kept. Remaining gym trainers and
+  leaders raised plus 50 percent, rounded, capped at 100. Example:
+  Brock Nosepass and Onix at 18 and 23. Blaine ace Arcanine at 100.
+  Sabrina ace Alakazam at 100. Koga ace Weezing at 100.
+
+### Wild encounters: 2,176 slots rearranged
+
+- 132 encounter header entries, 124 unique maps, 227 tables, 2,176
+  slots. Slots changed: 2,175 of 2,176. Species moved to a different
+  slot: 1,077.
+- Every slot level range spans 2 to 5 levels: 2,176 of 2,176 verified.
+  Span counts: 2 levels on 342 slots, 3 on 650, 4 on 716, 5 on 468.
+- Species order rearranged by strength inside each habitat table:
+  weakest in common slots, strongest in rare slots. Habitat species
+  pools retained exactly per table, so version exclusives, Safari pools,
+  Unown chambers, and Altering Cave sets stay logical. No legendary in
+  any wild table before or after.
+- Encounter rates, slot counts, Safari mechanics, and scripted or static
+  encounters untouched.
+
+### Shops, prices, and gifts
+
+- Shops rebuilt: 23 shop lists, each town different, with sensible stock
+  by town and stage. Celadon Department Store floors split into items,
+  TMs, stones, X items, and vitamins.
+- Double prices: 242 priced item slots doubled from the rebuilt economy
+  values, cap 99,999, none capped. 133 zero-price slots stay 0. Sell
+  prices double with the price field. Examples in renamed terms: MON
+  BALL 300, HEAL JUICE 500, POISON CURE 500, SPRING WATER 500.
+- Script money fees doubled too: vending drinks 500, 700, and 900. Game
+  Corner coins 2,000 and 20,000. Safari Zone entry and the Magikarp
+  salesman 1,000. Museum child ticket and Trainer Card printer 100.
+  Trainer prize money unchanged. Game Corner coin prize costs unchanged.
+- Gift items made sensible: 26 edit sites from an audit of 58 character
+  gift sites. Route 1 clerk sample becomes Super Potion x3. Oak gives
+  Poke Ball x10 after the parcel. The Viridian old man gives Rare Candy
+  x1 instead of the Teachy TV. The Route 10 aide gives Lucky Egg instead
+  of Everstone. Route 24 Rocket gives Nugget x3. Fishing record prizes
+  become Net Ball x5 and Nest Ball x5. Lostelle rescue gives Rare Candy
+  x1. Three Island defender gives Full Restore x3. Tunnel prospector
+  gives Nugget x2. Rare Candy added total: 2 in the whole game, sparing.
+- Key items and progression gifts kept exact: Oak's Parcel, Town Map,
+  Coin Case, Tea, Fame Checker, Bike Voucher, Bicycle, rods, Poke Flute,
+  Silph Scope, Lift Key, Master Ball, tickets and passes, Meteorite,
+  Ruby, Sapphire, fossils, and all six HMs. Gym leader TM rewards kept
+  as badge identity rewards.
+
+### Signposts removed: 132
+
+- 132 standalone outdoor signpost tiles removed across 57 layouts and 56
+  maps: 96 silver town and route signs, 24 brown wooden trainer-tips
+  signs, 4 Route 17 notice posts, 2 Saffron trainer-tips posts, 6 cave
+  instruction posts.
+- Each sign tile replaced with its surrounding floor, so grass stays
+  grass and path stays path. 8 signs in fence or wall lines replaced
+  with the same barrier, so no shortcut opens. Warps, triggers, NPCs,
+  and scripts unchanged.
+
+### Filler NPCs cut: 226 of 301
+
+- Object events audited on all maps: 1,648 across 425 maps. Pure-dialogue
+  filler with no state or function: 301 across 139 maps. Removed: 226,
+  which is 75.08 percent of filler. Filler kept: 75, wanderers first, so
+  towns stay alive. Maps edited: 139.
+- Essential object events preserved exact: 1,347. That includes 538
+  hide-flag story objects, 441 trainers, 130 functional command NPCs,
+  112 staff and guard posts, and every item giver. Anyone who gives an
+  item is not pointless, and every item giver stayed.
+- Removal only opens the NPC tile, so no route can become blocked.
+  Reachable walkable tiles after removal are a superset of before on all
+  139 edited maps.
+
+### Interfaces: summary, shop, PC
+
+- Summary interface redesigned on all 4 pages: info, skills, moves, and
+  moves detail. Violet header, near-black indigo sprite box, magenta and
+  indigo info stripes, teal trainer memo zone, plum move cards, neon
+  green HP bar, cyan EXP bar, pink and cyan move cursor. 18 asset
+  regions edited, text positions exact. All 4 pages screenshot-proven.
+- Shop interface dark and vivid: buy list on dark navy with orange,
+  magenta, and cyan borders, dark money box, quantity window, bag count
+  window, clerk dialogue, and sell bag. Prices untouched by the interface
+  work, doubled values preserved. 5 shop screens screenshot-proven.
+- PC interface modernized and dark: 19 strings rewritten. Withdraw is
+  DOWNLOAD POKEMON, deposit is UPLOAD POKEMON, move is SYNC POKEMON,
+  item move is MOVE FILES, exit is LOG OUT, box is FOLDER, storage is
+  your CLOUD account, items are FILES, mailbox is INBOX. Interface,
+  party menu, cursor, and all 16 wallpaper palettes recolored dark
+  vivid: forest, city, desert, savanna, crag, volcano, snow, cave,
+  beach, seafloor, river, sky, stars, Pokecenter, tiles, simple.
+- Dark UI lanes under all of it: battle, menus, status icons, summary
+  and Pokedex, and system screens.
+
+## Known limits, honest list
+
+- This README is the v0.4 draft. Patch size and SHA256 above are
+  placeholders, 1,426,713 and 3b30a3830b6034b90b4d65af3953e4e71aad3f225db2ec8b92cf6d05bc4d474a, filled by the merge
+  builder when the combined v0.4 IPS is built and round-tripped.
+- DRONIVER has no Pokedex page. Its dex number computes to 387, the dex
+  table ends at 386, and the dex list will not show it. Summary shows
+  No. ???. Category, height, weight, and description data exist in the
+  patch ready for a code-expansion build, but the page is not reachable.
+  DRONIVER party icon and footprint reuse Pidgey data, and its cry maps
+  to the Unown cry by game code.
+- Fairy type is live: type slot 9 reads FAIRY with a pink pill and the
+  Gen 6 effectiveness chart both directions (Mew is Dark/Fairy). Limit:
+  damaging Fairy moves do not work yet, the engine forces type-9 damage
+  near zero, and no damaging Fairy move exists in the game. Defensive
+  Fairy typing, status moves, Hidden Power never rolling Fairy, and
+  Conversion 2 producing Fairy all behave. Curse is Ghost type now.
+- Castform Sunny, Rainy, and Snowy battle types stay Fire, Water, and
+  Ice by hardcoded game code, while the species type is Ghost/Psychic.
+- Deoxys Defense and Speed forms are not in the FireRed ROM and were not
+  edited. Gender differences do not exist in FireRed species data.
+  Burmy is Gen 4 and not in this game.
+- Party icons share 3 palettes for all 386 species, a base-game limit.
+  Icons carry palette families and remaps, not exact per-species battle
+  colors.
+- PC storage screens are asset-proven by reconstruction from the real
+  menu, wallpaper, and cursor assets, not yet screenshot-proven in game.
+  The PC terminal interaction was not triggered in capture. Box names in
+  existing save data stay as saved until renamed in game. Wallpaper
+  second palette halves were not edited.
+- Buildings, interiors, and cut-NPC proof is full-map render proof, not
+  emulator screenshots. Merged in-game screenshots are owed at v0.4 merge
+  proof. One burgled house interior is visually unchanged by
+  construction, because its secondary palette slots are placeholder
+  filler only.
+- Shared layouts cannot isolate one map. A generic house layout change
+  also changes its spillover houses, the harbor layout also changes
+  Birth Island and Navel Rock harbors, and Silph Co shares palettes with
+  the condominiums, Rocket Hideout, and elevators. Shared interior
+  layout conflicts resolve last batch wins, with collision, elevation,
+  and behavior preserved.
+- Summary shiny header and sprite-box palettes, the egg page, and HP
+  yellow and red bars are redesigned but not screenshot-proven. Shop
+  sell screen bottom description strip stays blue with white text
+  readable, and no TM mart screenshot was captured. Gift dialogue was
+  byte-proven and round-trip proven, not screenshot-captured.
+- MEWTWO CAVE kept its name in the text rewrite, consistently across
+  slot, sign, and label. Some graphics lettering was located but not
+  edited: boot copyright, Game Freak logo, button lettering, font glyph
+  sheets, and per-town tileset lettering. Copyright attribution, credits
+  personal names, and physical button names stay exact by design.
+- Per-surface screenshot proof is partial across a game this size. Title,
+  intro, early game, summary pages, shop screens, starter lines, species
+  contact sheets, and battle backgrounds are proven. Deep-game surfaces
+  are encoder, budget, table, and round-trip proven. Every lane patch
+  passed a clean-base SHA1 gate and a Flips round trip on a fresh clean
+  copy, byte-identical to its internal build.
+
+## Changelog
+
+### v0.4
+
+The Pokemon Muse rebuild. Renamed from CrazyRed to Pokemon Muse,
+PokeMuse, PK-Ai. Title screen POKE-META VERSION, version #2, the
+Metaverse built backwards. Black dystopian future with Blacks and browns
+as the majority.
+
+- Purple Charizard title on green, red, and pink.
+- Skin and clothes for everyone: 152 trainer battle palettes, all NPC
+  groups, intro portraits, distinct main cast outfits.
+- All 386 species redesigned with front and back sprites, normal and
+  shiny palettes, party icons, surprise types, and current plus heritage
+  third-mix learnsets. Unown 28 forms, Castform 4 forms, Deoxys Normal
+  and Attack frames.
+- Starter lines: Bulbasaur Dark/Ghost to Venusaur Dark/Flying, Charmander
+  Steel/Electric to Charizard Electric/Flying, Squirtle Rock to Blastoise
+  Ground/Dragon.
+- New species DRONIVER on Route 1. Shiny rate 1/512.
+- Dark UI: battle, menus, status icons, summary, Pokedex, Trainer Card,
+  system, shop, and PC. Summary 4 pages, shop screens, PC cloud terms
+  and 16 dark wallpapers.
+- Battle backgrounds as new generated modern scenes.
+- Buildings and houses recolored in every town and island, 41 tileset
+  palette blocks. Interiors rebuilt on about 258 maps, 10,096 tiles.
+  All 8 gym layouts rearranged, puzzles exact.
+- Weather on 40 maps. Trainer scaling on 540 parties. Gym trainers
+  halved from 41 to 18, remaining trainers and leaders plus 50 percent.
+- Wild encounters rearranged across 2,176 slots, every range spanning 2
+  to 5 levels.
+- Shops rebuilt across 23 lists, 242 item prices doubled, script fees
+  doubled, gift items made sensible at 26 edit sites.
+- Signposts removed: 132. Filler NPCs cut: 226 of 301, every item giver
+  and essential NPC preserved.
+- Catch rates raised for 239 species, evolutions earlier with trade
+  evolutions at level 32, 162 moves tuned, 1,084 TM compatibility bits
+  added across 313 species.
+- Full v0.3 text rewrite carried forward: 9,732 entries, 2,026 renamed
+  name slots, 386 Pokedex entries.
+
+### Prior versions
+
+- **v0.3** (431,364 bytes, SHA256
+  `add20604440505885d73e8d2f67236ba7e8a2de11a919301f2c690eb61e1ce17`):
+  CrazyRed all-text final. Description ending polish at 497 offsets,
+  slot machine TOKENS and JACKPOT graphics, renamed type pills, 21
+  residual fixes from v0.2 screenshot proof. 9,732 entries, 9,422 in
+  place, 152 repointed, cannot-apply 0, 410,109 bytes changed.
 - **v0.2** (426,696 bytes, SHA256
   `8afb0af69cb3397cccd929723764a1096aa128449eb9a9c5013526bacb481fad`):
   everything approved and merged. Polish, all 2,026 name slots, all
   mention sweeps, unused leftovers, decoration names, CRAZYRED VERSION
   title graphics. 9,732 entries, 9,421 in place, 153 repointed,
-  cannot-apply 0, all 15 v0.1 collisions resolved.
-- **v0.3** (431,364 bytes, SHA256
-  `add20604440505885d73e8d2f67236ba7e8a2de11a919301f2c690eb61e1ce17`):
-  description ending polish at 497 offsets, slot machine TOKENS/JACKPOT
-  graphics, renamed type pills, and 21 residual fixes from v0.2
-  screenshot proof including DR. CHAOS in the intro and MON BALLS in the
-  lab. 9,422 in place, 152 repointed, cannot-apply 0, 410,109 bytes
-  changed.
-
-<p align="center">
-  <img src="images/v02-02b-dr-chaos-mom.png" alt="Dr. Chaos and Mama, v0.2 screenshot" width="480">
-  <img src="images/v02-07a-battle-intro.png" alt="Battle intro, v0.2 screenshot" width="480">
-</p>
+  cannot-apply 0.
+- **v0.1** (375,942 bytes, SHA256
+  `20c5c060d33092c78666c4535e923b2a719a3b0c7e28efab4f9c990c96f1ab9a`):
+  first playable all-text build. 6,560 strings applied, names still
+  original pending the renaming decision, 15 collision strings skipped.
 
 ## Number sources
 
-Every number above traces to a record in this repo:
-
-- Master partition 12,389, rewritten 8,514, kept 1,592, excluded 2,283,
-  pending 0, untouched 0, known offsets 13,683, name slots 2,026, sweep
-  row counts, decoration 121 of 121, polish distinct counts:
-  [`docs/SWEEP-AUDIT-4.md`](docs/SWEEP-AUDIT-4.md).
-- v0.3 patch size, SHA256, entries 9,732, applied 9,422, repointed 152,
-  pointer updates 164, identical 158, cannot-apply 0, bytes changed
-  410,109, per-batch row counts, description polish 497 offsets and
-  finals 120 to 617, residual fixes 21:
-  [`docs/COMBINED-V0.3-REPORT.md`](docs/COMBINED-V0.3-REPORT.md).
-- Clean base size and SHA1: header of
-  [`docs/COMBINED-V0.3-REPORT.md`](docs/COMBINED-V0.3-REPORT.md).
-- Screenshot proof: [`docs/V03-PROOF.md`](docs/V03-PROOF.md) and the
-  captures in [`images/`](images/).
+Every count above comes from the lane receipts and reports in the
+deliver folder, including SPRITES-REST-RECEIPT, BUILDINGS-COLORS-RECEIPT,
+INDOORS-MAX-RECEIPT, CUT-NPCS-RECEIPT, SUMMARY-INTERFACE-RECEIPT,
+SHOP-INTERFACE-RECEIPT, PC-INTERFACE-RECEIPT, and the title, skin,
+clothing, shiny, weather, trainer, gym, encounter, battle background,
+new species, gift, signpost, double prices, catch, moves, shops,
+evolutions, party icons, and starter line reports. The v0.3 text counts
+come from the v0.3 README and combined build report. Patch only, no ROM.

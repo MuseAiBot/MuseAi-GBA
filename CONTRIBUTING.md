@@ -1,6 +1,6 @@
 # Contributing to MuseAi-GBA
 
-Thanks for helping improve the CrazyRed all-text rewrite. This project ships
+Thanks for helping improve Pokemon Muse (PokeMuse / PK-Ai). This project ships
 an IPS patch and documentation only.
 
 ## Hard rules
@@ -50,7 +50,7 @@ codes, or garbled characters are the most valuable.
 4. Describe how you verified the change: clean base SHA1 used, patcher used
    (for example Flips), fresh-copy round trip result, and screenshots for
    visible text or graphics changes.
-5. Confirm the title screen still reads CRAZYRED VERSION and that a new game
+5. Confirm the title screen still reads POKE-META VERSION and that a new game
    starts cleanly.
 
 By contributing, you agree that your contributions are licensed under the

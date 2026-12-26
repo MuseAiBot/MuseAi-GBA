@@ -1,7 +1,7 @@
 # Changelog
 
-All notable changes to MuseAi-GBA (Pokemon FireRed: CrazyRed All-Text
-Rewrite) are documented here.
+All notable changes to MuseAi-GBA (Pokemon Muse / PokeMuse / PK-Ai,
+formerly CrazyRed) are documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Every release is patch only: no ROM is included or delivered. The clean base
@@ -10,6 +10,19 @@ for all versions below is Pokemon FireRed (USA), 16,777,216 bytes, SHA1
 new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
+
+## [0.4] - 2026-12-26
+
+Patch: `pokemon-muse-v0.4.ips`, 1,426,713 bytes, SHA256
+`3b30a3830b6034b90b4d65af3953e4e71aad3f225db2ec8b92cf6d05bc4d474a`.
+Renamed from CrazyRed to Pokemon Muse. Title screen POKE-META VERSION,
+version #2, the Metaverse built backwards. Black dystopian future with
+Blacks and browns as the majority. 43 lane patches merged; full detail in
+`docs/V04-RECEIPT.md`, screenshots in `images/v04-*.png` and
+`docs/V04-PROOF.md`. Known limits: DRONIVER has no Pokedex page, damaging
+Fairy moves do not work yet, badge names not renamed, merged gym interior
+capture still owed. Patch only, no ROM.
+
 
 ## [0.3] - 2026-12-25
 

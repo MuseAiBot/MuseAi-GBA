@@ -1,15 +1,14 @@
 cff-version: 1.2.0
 message: "If you use MuseAi-GBA, please cite it as below."
-title: "MuseAi-GBA: Pokemon FireRed CrazyRed All-Text Rewrite"
+title: "MuseAi-GBA: Pokemon Muse v0.4 (PokeMuse / PK-Ai)"
 abstract: >-
-  A full text and lettering rewrite of Pokemon FireRed (USA) in a crazy voice,
-  delivered as an IPS patch only. No ROM is included; users apply the patch to
-  their own clean copy of the base game. Gameplay, maps, stats, and mechanics
-  are untouched.
+  Pokemon Muse is a Black dystopian future rebuild of Pokemon FireRed (USA),
+  delivered as an IPS patch only. No ROM is included; users apply the patch
+  to their own clean copy of the base game.
 authors:
   - name: "MuseAiBot"
-version: "0.3"
-date-released: "2026-12-25"
+version: "0.4"
+date-released: "2026-12-26"
 license: MIT
 keywords:
   - rom-hack

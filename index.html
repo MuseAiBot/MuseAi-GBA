@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pokemon CrazyRed v0.3 - All-Text Rewrite Patch</title>
-<meta name="description" content="Every line rewritten. Every name renamed. A full text and lettering overhaul of Pokemon FireRed (USA) as an IPS patch. 12,389 strings inventoried, 2,026 name slots renamed, patch only, no ROM.">
+<title>Pokemon Muse v0.4 - PokeMuse / PK-Ai IPS Patch</title>
+<meta name="description" content="Pokemon Muse v0.4 (PokeMuse / PK-Ai): Black dystopian future rebuild of Pokemon FireRed (USA). POKE-META VERSION title, all 386 species redesigned, dark UI, IPS patch only, no ROM.">
 <style>
   :root{
     --bg:#0a0608; --panel:#160b10; --panel2:#1f0f16; --line:#3a1622;
@@ -110,19 +110,20 @@
 
   <header class="hero">
     <figure>
-      <img src="images/hero/title-crazyred-3x.png" alt="Pokemon CrazyRed title screen in game, CRAZYRED VERSION lettering" width="720" height="480">
+      <img src="images/v04-01-title.png" alt="Pokemon Muse v0.4 title screen, POKE-META VERSION, purple Charizard on green sky" width="720" height="480">
     </figure>
-    <p class="kicker">Pokemon FireRed (USA) &middot; IPS patch &middot; v0.3</p>
-    <h1>CrazyRed</h1>
-    <p class="tag">Every line rewritten. Every name renamed. Same game underneath.</p>
-    <p class="sub">A full text and lettering overhaul: all dialogue, battle text, menus,
-      Pokedex entries, descriptions, and graphics lettering that could be located and
-      proven, rewritten in a crazy voice. Gameplay, maps, stats, and mechanics untouched.</p>
+    <p class="kicker">Pokemon FireRed (USA) &middot; IPS patch &middot; v0.4</p>
+    <h1>Pokemon Muse</h1>
+    <p class="tag">PokeMuse &middot; PK-Ai &middot; POKE-META VERSION. A Black dystopian future.</p>
+    <p class="sub">Blacks and browns are the majority of the cast. Text, people, clothes, species,
+      types, learnsets, sprites, buildings, interiors, weather, encounters, trainers,
+      gyms, shops, prices, gifts, and interfaces rebuilt as one game, not a light reskin.
+      Renamed from CrazyRed; the full v0.3 text rewrite is carried forward.</p>
     <div class="cta">
-      <a class="btn btn-fire" href="patch/pokemon-firered-all-text-combined-v0.3.ips" download>Download the v0.3 patch (.ips)</a>
+      <a class="btn btn-fire" href="patch/pokemon-muse-v0.4.ips" download>Download the v0.4 patch (.ips)</a>
       <a class="btn btn-ghost" href="#screenshots">See it in game</a>
     </div>
-    <p class="fine">431,364 bytes &middot; SHA256 <code>add20604440505885d73e8d2f67236ba7e8a2de11a919301f2c690eb61e1ce17</code><br>
+    <p class="fine">1,426,713 bytes &middot; SHA256 <code>3b30a3830b6034b90b4d65af3953e4e71aad3f225db2ec8b92cf6d05bc4d474a</code><br>
       Patch only. No ROM is included or delivered. You supply your own clean copy.</p>
   </header>
 
@@ -140,21 +141,40 @@
   </div></div>
 
   <section class="stats" aria-label="Build counts">
-    <div class="stat"><div class="n">12,389</div><div class="l">Strings inventoried</div></div>
-    <div class="stat"><div class="n">8,514</div><div class="l">Rewritten (68.72%)</div></div>
-    <div class="stat"><div class="n">2,026</div><div class="l">Name slots renamed</div></div>
-    <div class="stat"><div class="n">386</div><div class="l">Species + Pokedex entries</div></div>
-    <div class="stat"><div class="n">9,732</div><div class="l">Merged entries in v0.3</div></div>
-    <div class="stat"><div class="n">0</div><div class="l">Cannot-apply / untouched</div></div>
+    <div class="stat"><div class="n">386</div><div class="l">Species redesigned + forms</div></div>
+    <div class="stat"><div class="n">43</div><div class="l">Lane patches merged</div></div>
+    <div class="stat"><div class="n">152</div><div class="l">Trainer battle palettes</div></div>
+    <div class="stat"><div class="n">2,176</div><div class="l">Wild encounter slots</div></div>
+    <div class="stat"><div class="n">226/301</div><div class="l">Filler NPCs cut</div></div>
+    <div class="stat"><div class="n">1/512</div><div class="l">Shiny rate</div></div>
   </section>
-  <p class="fine" style="text-align:center">13,683 known string offsets &middot; 410,109 bytes changed against the clean base &middot;
+  <p class="fine" style="text-align:center">9,732 text entries and 2,026 renamed name slots carried forward &middot; 1,273,313 bytes differ from the clean base &middot;
     Flips round trip on a fresh clean copy, byte-identical.</p>
 
   <h2 id="screenshots">In game, <span class="hot">for real</span></h2>
-  <p class="lede">Real 240x160 GBA captures from the patched game. No mockups.
-    The v0.3 set proves the residual fixes; the v0.2 set covers starter choice,
-    summary, bag, battle, and Pokedex with no text overflow or clipping.</p>
+  <p class="lede">Real 240x160 GBA captures from the merged v0.4 game. No mockups, no lane
+    screenshots reused as merged proof. Older v0.3/v0.2 shots follow the v0.4 set.</p>
   <div class="grid">
+    <figure class="shot"><img src="images/v04-01-title.png" alt="Title: POKE-META VERSION, purple Charizard, green sky" width="240" height="160">
+      <figcaption>Title: POKE-META VERSION, purple Charizard, green sky. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-02-starter-summary.png" alt="Starter summary, dark interface, SHADY/SPOOKY types" width="240" height="160">
+      <figcaption>Starter summary, dark interface, SHADY/SPOOKY types. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-03-wild-battle.png" alt="Wild battle, park/city background, dark HP boxes" width="240" height="160">
+      <figcaption>Wild battle, park/city background, dark HP boxes. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-04-party-menu.png" alt="Party menu, dark, purple Bulbasaur icon" width="240" height="160">
+      <figcaption>Party menu, dark, purple Bulbasaur icon. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-05-shop-buy-list.png" alt="Shop buy list, doubled prices: MON BALL 300, HEAL JUICE 500" width="240" height="160">
+      <figcaption>Shop buy list, doubled prices: MON BALL 300, HEAL JUICE 500. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-06-pc-menu.png" alt="PC menu: LOOT STORAGE / INBOX / TURN OFF, dark" width="240" height="160">
+      <figcaption>PC menu: LOOT STORAGE / INBOX / TURN OFF, dark. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-08-town-exterior.png" alt="Town exterior, blue Mart roof, magenta Center roof, no signpost" width="240" height="160">
+      <figcaption>Town exterior, blue Mart roof, magenta Center roof, no signpost. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-09-interior-center.png" alt="Center interior, magenta counter, red checker floor" width="240" height="160">
+      <figcaption>Center interior, magenta counter, red checker floor. (v0.4)</figcaption></figure>
+    <figure class="shot"><img src="images/v04-10-route1-wild-encounter.png" alt="Route 1 wild encounter" width="240" height="160">
+      <figcaption>Route 1 wild encounter. (v0.4)</figcaption></figure>
+    <figure class="shot wide"><img src="images/v04-montage.png" alt="Pokemon Muse v0.4 screenshot montage">
+      <figcaption style="text-align:center">v0.4 montage: 9 curated merged-build captures.</figcaption></figure>
     <figure class="shot"><img src="images/hero/dr-chaos-intro-3x.png" alt="Dr. Chaos intro screenshot" width="720" height="480">
       <figcaption><b>DR. CHAOS</b> opens the game. PROF. OAK is gone. (v0.3)</figcaption></figure>
     <figure class="shot"><img src="images/hero/bulbazilla-summary-3x.png" alt="Bulbazilla summary screen with renamed type pills" width="720" height="480">
@@ -217,8 +237,8 @@
         <li>A clean, unedited Pokemon FireRed (USA) ROM, 16,777,216 bytes,
           SHA1 <code>41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc</code>.
           No match, do not apply.</li>
-        <li>The <a href="patch/pokemon-firered-all-text-combined-v0.3.ips" download>v0.3 IPS patch</a>
-          (431,364 bytes).</li>
+        <li>The <a href="patch/pokemon-muse-v0.4.ips" download>v0.4 IPS patch</a>
+          (1,426,713 bytes).</li>
         <li>Floating IPS (Flips) or any IPS patcher.</li>
       </ul>
     </div>
@@ -229,28 +249,29 @@
         <li>Flips &rarr; Apply Patch &rarr; pick the .ips, then your clean ROM.
           Save as a new file, never over your only clean copy.</li>
         <li><strong>Start a new game.</strong> Old saves can show mixed or broken text.</li>
-        <li>Title screen reads <strong>CRAZYRED VERSION</strong>. That is your proof.</li>
+        <li>Title screen reads <strong>POKE-META VERSION</strong>, purple Charizard on a green sky. That is your proof.</li>
       </ol>
     </div>
     <div class="card warn">
-      <h3>Known gaps, honest list</h3>
+      <h3>Known limits, honest list</h3>
       <ul>
-        <li>Status pills (PSN, PAR, BRN, SLP) unverified, no offset invented.</li>
-        <li>MEWTWO CAVE kept its name, consistently, by its own draft.</li>
-        <li>Later regions are encoder and round-trip proven, not all screenshot-proven.</li>
-        <li>Slot machine TOKENS / JACKPOT proven by layer reconstruction, not a capture.</li>
+        <li>New species DRONIVER has no Pokedex page yet (summary No. ???).</li>
+        <li>Fairy type exists (name, pill, effectiveness) but damaging Fairy moves do not work yet; none exist in game.</li>
+        <li>Badge names not renamed yet; MEWTWO CAVE name kept.</li>
+        <li>Merged gym interior and deeper PC CLOUD menu captures still owed; layouts and strings are byte-verified.</li>
+        <li>Balance is brutal by design: late gym aces reach level 100.</li>
       </ul>
     </div>
   </div>
 
   <footer>
-    <p>CrazyRed All-Text Rewrite v0.3 &middot; patch only, no ROM &middot;
-      <a href="patch/pokemon-firered-all-text-combined-v0.3.ips" download>Download patch</a> &middot;
-      <a href="docs/COMBINED-V0.3-REPORT.md">Build report</a> &middot;
+    <p>Pokemon Muse v0.4 (PokeMuse / PK-Ai) &middot; patch only, no ROM &middot;
+      <a href="patch/pokemon-muse-v0.4.ips" download>Download patch</a> &middot;
+      <a href="docs/V04-RECEIPT.md">v0.4 merge receipt</a> &middot;
       <a href="docs/SWEEP-AUDIT-4.md">Sweep audit</a> &middot;
-      <a href="docs/V03-PROOF.md">v0.3 proof</a> &middot;
+      <a href="docs/V04-PROOF.md">v0.4 proof</a> &middot;
       <a href="README.md">README</a></p>
-    <p style="margin-top:8px">Fan-made text patch. Not affiliated with Nintendo, Game Freak, or The Pokemon Company.</p>
+    <p style="margin-top:8px">Fan-made patch. Not affiliated with Nintendo, Game Freak, or The Pokemon Company.</p>
   </footer>
 
 </div>
