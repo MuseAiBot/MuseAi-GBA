@@ -1,4 +1,4 @@
-# Pokemon Muse v0.4
+# Pokemon Muse v0.5
 
 Also called PokeMuse. Short name: PK-Ai.
 
@@ -15,61 +15,20 @@ as a light reskin.
 **Patch only. No ROM is included or delivered, ever.** You supply your own
 clean copy of the game and apply the IPS patch to it.
 
-## Screenshots (v0.4, real 240x160 captures)
-
-![Pokemon Muse v0.4 montage](images/v04-montage.png)
-
-![Title: POKE-META VERSION, purple Charizard, green sky](images/v04-01-title.png)
-
-*Title: POKE-META VERSION, purple Charizard, green sky.*
-
-![Starter summary, dark interface, SHADY/SPOOKY types](images/v04-02-starter-summary.png)
-
-*Starter summary, dark interface, SHADY/SPOOKY types.*
-
-![Wild battle, park/city background, dark HP boxes](images/v04-03-wild-battle.png)
-
-*Wild battle, park/city background, dark HP boxes.*
-
-![Party menu, dark, purple Bulbasaur icon](images/v04-04-party-menu.png)
-
-*Party menu, dark, purple Bulbasaur icon.*
-
-![Shop buy list, doubled prices: MON BALL 300, HEAL JUICE 500](images/v04-05-shop-buy-list.png)
-
-*Shop buy list, doubled prices: MON BALL 300, HEAL JUICE 500.*
-
-![PC menu: LOOT STORAGE / INBOX / TURN OFF, dark](images/v04-06-pc-menu.png)
-
-*PC menu: LOOT STORAGE / INBOX / TURN OFF, dark.*
-
-![Town exterior, blue Mart roof, magenta Center roof, no signpost](images/v04-08-town-exterior.png)
-
-*Town exterior, blue Mart roof, magenta Center roof, no signpost.*
-
-![Center interior, magenta counter, red checker floor](images/v04-09-interior-center.png)
-
-*Center interior, magenta counter, red checker floor.*
-
-![Route 1 wild encounter](images/v04-10-route1-wild-encounter.png)
-
-*Route 1 wild encounter.*
-
-Download: [patch/pokemon-muse-v0.4.ips](patch/pokemon-muse-v0.4.ips) or the [v0.4 release](https://github.com/MuseAiBot/MuseAi-GBA/releases/tag/v0.4). Merge receipt: [docs/V04-RECEIPT.md](docs/V04-RECEIPT.md). Proof detail: [docs/V04-PROOF.md](docs/V04-PROOF.md).
-
 ## What you need
 
 - A clean, unedited Pokemon FireRed (USA) v1.0 ROM image, 16,777,216
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.4, 1,426,713 bytes, SHA256 3b30a3830b6034b90b4d65af3953e4e71aad3f225db2ec8b92cf6d05bc4d474a.
+- The patch file for v0.5, 1,582,030 bytes, SHA256 f7b12772c39af57270c7bf62b494dc3c23daba813a8c6dd5d2d4874ec17dc9db.
+  Standalone clean-to-v0.5 patch. Do not stack it on v0.4.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.4 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -359,21 +318,26 @@ Download: [patch/pokemon-muse-v0.4.ips](patch/pokemon-muse-v0.4.ips) or the [v0.
 
 ## Known limits, honest list
 
-- This README is the v0.4 draft. Patch size and SHA256 above are
-  placeholders, 1,426,713 and 3b30a3830b6034b90b4d65af3953e4e71aad3f225db2ec8b92cf6d05bc4d474a, filled by the merge
-  builder when the combined v0.4 IPS is built and round-tripped.
-- DRONIVER has no Pokedex page. Its dex number computes to 387, the dex
-  table ends at 386, and the dex list will not show it. Summary shows
-  No. ???. Category, height, weight, and description data exist in the
-  patch ready for a code-expansion build, but the page is not reachable.
-  DRONIVER party icon and footprint reuse Pidgey data, and its cry maps
-  to the Unown cry by game code.
-- Fairy type is live: type slot 9 reads FAIRY with a pink pill and the
-  Gen 6 effectiveness chart both directions (Mew is Dark/Fairy). Limit:
-  damaging Fairy moves do not work yet, the engine forces type-9 damage
-  near zero, and no damaging Fairy move exists in the game. Defensive
-  Fairy typing, status moves, Hidden Power never rolling Fairy, and
-  Conversion 2 producing Fairy all behave. Curse is Ghost type now.
+- DRONIVER has a Pokedex page in v0.5: No.387, DELIVERY POKEMON, needs
+  National Dex enabled, area map blank, dex list text yellow on striped
+  rows and hard to read. The 24 new evolutions (slots 253-276) have no
+  dex page: their numbers compute to 388-411 past the 387 table, summary
+  shows No. ???. Prepared dex data sits in free space for a decomp
+  dex-expansion build. DRONIVER and new-evolution cries reuse the Unown
+  cry by game code.
+- Fairy type is live and damaging in v0.5: STAR SWIFT, CUTE SMOOCH and
+  CUTE CHARM deal Fairy special damage. Sweet Kiss and Charm are no
+  longer pure status moves. No Fairy TM, tutor entry or learnset
+  additions; Hidden Power and Conversion still cannot produce Fairy.
+  Curse is Ghost type.
+- Every evolution in v0.5 is plain level, including stone, friendship,
+  trade and Clamperl branches. Branched species reach later branches by
+  cancelling earlier branch evolutions with B. Tropius and Luvdisc got
+  no new evolution (overflow).
+- Banks, jobs, rent, difficulty, New Game Plus and Shiny Charm are
+  script/counter systems with fixed amounts and caps, no RTC timers, no
+  real app screens, no difficulty AI switch, shiny rate stays 1/512.
+  EARBUDS sells for 6,000 in evolution shops.
 - Castform Sunny, Rainy, and Snowy battle types stay Fire, Water, and
   Ice by hardcoded game code, while the species type is Ghost/Psychic.
 - Deoxys Defense and Speed forms are not in the FireRed ROM and were not
@@ -403,8 +367,8 @@ Download: [patch/pokemon-muse-v0.4.ips](patch/pokemon-muse-v0.4.ips) or the [v0.
   sell screen bottom description strip stays blue with white text
   readable, and no TM mart screenshot was captured. Gift dialogue was
   byte-proven and round-trip proven, not screenshot-captured.
-- MEWTWO CAVE kept its name in the text rewrite, consistently across
-  slot, sign, and label. Some graphics lettering was located but not
+- MEWTWOO CAVE is renamed consistently in v0.5. Some graphics lettering
+  was located but not
   edited: boot copyright, Game Freak logo, button lettering, font glyph
   sheets, and per-town tileset lettering. Copyright attribution, credits
   personal names, and physical button names stay exact by design.
@@ -416,6 +380,48 @@ Download: [patch/pokemon-muse-v0.4.ips](patch/pokemon-muse-v0.4.ips) or the [v0.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5
+
+Ten lane patches merged on v0.4, 216,443 bytes changed vs v0.4.
+Patch 1,582,030 bytes, SHA256
+f7b12772c39af57270c7bf62b494dc3c23daba813a8c6dd5d2d4874ec17dc9db.
+Full accounting in `deliver/V05-RECEIPT.md`, merged screenshots in
+`proof/v05/`.
+
+- 24 new evolutions, slots 253-276: SIRLEEKS, TWINGUARD, GUILLOTINA,
+  STAMPEDE, LAGOONARA, FOSSILFURY, DREAMFEAST, BOREDRAGON, SPIKEBYTE,
+  BASTIONBUG, HORNICANE, REEFLORA, PARCELJET, RAZORWING, ORBANTLER,
+  GRAFFITAIL, BELLBUSTER, GEMGREMLIN, TWINMAW, EMBERFORGE, VERTIGOPAW,
+  SCARCLAW, VENOMBLADE, DOOMWING at Lv28-36, evolve-only.
+- Every evolution is level now: 208 entries, all EVO_LEVEL. Trade,
+  stone, friendship, time, beauty and personality methods are gone,
+  thresholds eased to Lv6-36 for converted evolutions.
+- Fairy damaging moves live: STAR SWIFT, CUTE SMOOCH, CUTE CHARM.
+  DRONIVER Pokedex page No.387 with National Dex.
+- Boat instant travel Pallet Town <-> Cinnabar Island, no fare.
+- 5 banks in pointless houses: deposit, withdraw, interest, loans,
+  rent and bill payments, ATM, shared account across branches.
+- All 19 Center upstairs floors are a MUSE HUB: trade/battle lounge,
+  PC cloud bay, evolution-item vending, healing lounge.
+- Signs gone everywhere: 123 tiles, 37 maps, Center/Mart/Gym sign
+  assemblies plain in every town. Route 23 badge statues kept.
+- Badges renamed STONE, SPLASH, ZAPPY, LEAFY, SICK, MIND, BLAZE, QUAKE.
+  Status words swept to SICK, NUMB, DOZE, BURN, COLD, GERM, DOWN.
+  MEWTWOO CAVE.
+- Modern life: phone app menu, SMARTPHONE and 12 more modern items,
+  7 modern trainer classes, day/night town palettes, fast travel hubs
+  (bus, rideshare, ferry, metro), rent apartment, delivery/streaming/
+  gym jobs, Safari zoo photo, arcade prizes, paid move tutors with
+  every species able to learn all 15 tutor moves, weather move and
+  ability boosts, roaming legendaries, berry food truck, difficulty
+  desk, New Game Plus kit, Shiny Charm quest, modern credits.
+- Battle backgrounds underwater, pond and mountain as unique scenes.
+  Every real species holds a wild held item. Game Corner prizes
+  modernized. Safari 50 balls, 1,200 steps, friendlier bait and flee.
+  Evolution-item shops in 16 shops, Dept Store 4F full counter.
+- Surf and fishing encounters modernized, cry pitch by size, footprint
+  swaps, 24 dex joke entries, Version 1 teaser on title/credits text.
 
 ### v0.4
 

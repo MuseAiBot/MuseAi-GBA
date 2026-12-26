@@ -11,6 +11,21 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5] - 2026-12-26
+
+Patch: `pokemon-muse-v0.5.ips`, 1,582,030 bytes, SHA256
+`f7b12772c39af57270c7bf62b494dc3c23daba813a8c6dd5d2d4874ec17dc9db`.
+Standalone clean-to-v0.5 patch; do not stack on v0.4. Ten lane patches
+merged on v0.4, 216,443 bytes changed vs v0.4. 24 new evolutions
+(SIRLEEKS through DOOMWING), every evolution level-only and easier,
+damaging Fairy moves live, DRONIVER Pokedex No.387, Pallet-Cinnabar boat,
+5 banks, 19 Center upstairs MUSE HUB floors, signs removed, badges and
+status words renamed, modern phone/items/classes/fast travel/jobs,
+unique underwater/pond/mountain battle backgrounds, held items,
+Game Corner and Safari modernized, evolution-item shops. Full detail in
+`docs/V05-RECEIPT.md`, screenshots in `images/v05-*.png` and
+`docs/V05-PROOF.md`. Patch only, no ROM.
+
 ## [0.4] - 2026-12-26
 
 Patch: `pokemon-muse-v0.4.ips`, 1,426,713 bytes, SHA256
