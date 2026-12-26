@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokemon CrazyRed v0.3 - All-Text Rewrite Patch</title>
+<meta name="description" content="Every line rewritten. Every name renamed. A full text and lettering overhaul of Pokemon FireRed (USA) as an IPS patch. 12,389 strings inventoried, 2,026 name slots renamed, patch only, no ROM.">
+<style>
+  :root{
+    --bg:#0a0608; --panel:#160b10; --panel2:#1f0f16; --line:#3a1622;
+    --red:#ff3b30; --ember:#ff7a1a; --gold:#ffc21a; --cream:#fff3e0;
+    --muted:#c9a9a3; --dim:#8f6f6a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--cream);
+    font-family:Verdana,Geneva,"Segoe UI",system-ui,sans-serif;line-height:1.55;
+    background-image:
+      radial-gradient(1100px 520px at 50% -120px,rgba(255,59,48,.28),transparent 65%),
+      radial-gradient(800px 420px at 88% 22%,rgba(255,122,26,.12),transparent 60%),
+      radial-gradient(700px 500px at 8% 62%,rgba(255,194,26,.07),transparent 60%);}
+  img{image-rendering:pixelated;display:block;max-width:100%}
+  a{color:var(--gold)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 72px}
+
+  /* hero: the screenshot IS the first screen */
+  .hero{padding:34px 0 8px;text-align:center}
+  .hero figure{margin:0 auto;max-width:840px;border:3px solid var(--line);
+    border-radius:14px;overflow:hidden;background:#000;
+    box-shadow:0 0 0 1px #000,0 24px 70px rgba(255,59,48,.22),0 10px 34px rgba(0,0,0,.7)}
+  .hero figure img{width:100%}
+  .kicker{margin-top:26px;letter-spacing:.34em;font-size:12px;font-weight:700;
+    color:var(--ember);text-transform:uppercase}
+  h1{font-size:clamp(38px,7.2vw,76px);line-height:.98;letter-spacing:.01em;
+    text-transform:uppercase;margin:10px 0 6px;
+    background:linear-gradient(180deg,#fff3e0 18%,var(--gold) 52%,var(--ember) 78%,var(--red));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .tag{font-size:clamp(16px,2.4vw,21px);color:var(--cream);font-weight:700}
+  .sub{color:var(--muted);max-width:720px;margin:10px auto 0;font-size:15px}
+  .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:26px 0 8px}
+  .btn{display:inline-block;padding:15px 26px;border-radius:10px;font-weight:800;
+    text-decoration:none;font-size:16px;border:2px solid transparent}
+  .btn-fire{background:linear-gradient(180deg,var(--ember),var(--red));color:#fff;
+    box-shadow:0 10px 28px rgba(255,59,48,.4)}
+  .btn-fire:hover{filter:brightness(1.12)}
+  .btn-ghost{border-color:var(--line);color:var(--cream);background:var(--panel)}
+  .btn-ghost:hover{border-color:var(--ember)}
+  .fine{color:var(--dim);font-size:12.5px;margin-top:10px}
+  .fine code{color:var(--muted);word-break:break-all}
+
+  /* rename ticker */
+  .ticker{margin:34px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:12px 0;overflow:hidden;white-space:nowrap;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .ticker div{display:inline-block;animation:slide 46s linear infinite;font-weight:800;
+    letter-spacing:.06em;font-size:14px;color:var(--muted)}
+  .ticker b{color:var(--gold)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.ticker div{animation:none}}
+
+  /* counts */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));
+    gap:12px;margin:36px 0 6px}
+  .stat{background:linear-gradient(180deg,var(--panel2),var(--panel));
+    border:1px solid var(--line);border-radius:12px;padding:18px 14px;text-align:center}
+  .stat .n{font-size:32px;font-weight:900;color:var(--gold);line-height:1.05}
+  .stat .l{font-size:12px;color:var(--muted);text-transform:uppercase;
+    letter-spacing:.09em;margin-top:6px}
+
+  h2{font-size:clamp(24px,4vw,36px);text-transform:uppercase;letter-spacing:.02em;
+    margin:52px 0 6px}
+  h2 .hot{color:var(--red)}
+  .lede{color:var(--muted);max-width:780px;margin-bottom:20px;font-size:15px}
+
+  /* gallery */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+  .shot{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    overflow:hidden}
+  .shot img{width:100%}
+  .shot figcaption{padding:11px 14px;font-size:13.5px;color:var(--muted)}
+  .shot figcaption b{color:var(--cream)}
+  .wide{grid-column:1/-1}
+  .wide img{width:min(512px,100%);margin:0 auto}
+
+  /* renames */
+  .renames{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .rename{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:12px 14px;font-size:14px}
+  .rename s{color:var(--dim);text-decoration-color:var(--red)}
+  .rename .arrow{color:var(--ember);font-weight:900;padding:0 6px}
+  .rename b{color:var(--gold)}
+
+  /* steps + panels */
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));
+    border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{font-size:16px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px}
+  .card ol,.card ul{padding-left:20px;color:var(--muted);font-size:14.5px}
+  .card li{margin:7px 0}
+  .card code{color:var(--gold);font-size:12.5px;word-break:break-all}
+  .warn{border-color:#6b2a12;background:linear-gradient(180deg,#241109,#170b08)}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:22px;
+    color:var(--dim);font-size:13px;text-align:center}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <figure>
+      <img src="images/hero/title-crazyred-3x.png" alt="Pokemon CrazyRed title screen in game, CRAZYRED VERSION lettering" width="720" height="480">
+    </figure>
+    <p class="kicker">Pokemon FireRed (USA) &middot; IPS patch &middot; v0.3</p>
+    <h1>CrazyRed</h1>
+    <p class="tag">Every line rewritten. Every name renamed. Same game underneath.</p>
+    <p class="sub">A full text and lettering overhaul: all dialogue, battle text, menus,
+      Pokedex entries, descriptions, and graphics lettering that could be located and
+      proven, rewritten in a crazy voice. Gameplay, maps, stats, and mechanics untouched.</p>
+    <div class="cta">
+      <a class="btn btn-fire" href="patch/pokemon-firered-all-text-combined-v0.3.ips" download>Download the v0.3 patch (.ips)</a>
+      <a class="btn btn-ghost" href="#screenshots">See it in game</a>
+    </div>
+    <p class="fine">431,364 bytes &middot; SHA256 <code>add20604440505885d73e8d2f67236ba7e8a2de11a919301f2c690eb61e1ce17</code><br>
+      Patch only. No ROM is included or delivered. You supply your own clean copy.</p>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div>
+    PALLET TOWN &rarr; <b>PANIC TOWN</b> &nbsp;&middot;&nbsp; PROF. OAK &rarr; <b>DR. CHAOS</b> &nbsp;&middot;&nbsp;
+    PIKACHU &rarr; <b>PIKABOOM</b> &nbsp;&middot;&nbsp; BULBASAUR &rarr; <b>BULBAZILLA</b> &nbsp;&middot;&nbsp;
+    MASTER BALL &rarr; <b>BOSS BALL</b> &nbsp;&middot;&nbsp; POTION &rarr; <b>HEAL JUICE</b> &nbsp;&middot;&nbsp;
+    TEAM ROCKET &rarr; <b>ROCKET GANG</b> &nbsp;&middot;&nbsp; KANTO &rarr; <b>KRAZO</b> &nbsp;&middot;&nbsp;
+    SNORLAX &rarr; <b>SNORLAZY</b> &nbsp;&middot;&nbsp; NORMAL &rarr; <b>BORING</b> &nbsp;&middot;&nbsp;
+    PALLET TOWN &rarr; <b>PANIC TOWN</b> &nbsp;&middot;&nbsp; PROF. OAK &rarr; <b>DR. CHAOS</b> &nbsp;&middot;&nbsp;
+    PIKACHU &rarr; <b>PIKABOOM</b> &nbsp;&middot;&nbsp; BULBASAUR &rarr; <b>BULBAZILLA</b> &nbsp;&middot;&nbsp;
+    MASTER BALL &rarr; <b>BOSS BALL</b> &nbsp;&middot;&nbsp; POTION &rarr; <b>HEAL JUICE</b> &nbsp;&middot;&nbsp;
+    TEAM ROCKET &rarr; <b>ROCKET GANG</b> &nbsp;&middot;&nbsp; KANTO &rarr; <b>KRAZO</b> &nbsp;&middot;&nbsp;
+    SNORLAX &rarr; <b>SNORLAZY</b> &nbsp;&middot;&nbsp; NORMAL &rarr; <b>BORING</b> &nbsp;&middot;&nbsp;
+  </div></div>
+
+  <section class="stats" aria-label="Build counts">
+    <div class="stat"><div class="n">12,389</div><div class="l">Strings inventoried</div></div>
+    <div class="stat"><div class="n">8,514</div><div class="l">Rewritten (68.72%)</div></div>
+    <div class="stat"><div class="n">2,026</div><div class="l">Name slots renamed</div></div>
+    <div class="stat"><div class="n">386</div><div class="l">Species + Pokedex entries</div></div>
+    <div class="stat"><div class="n">9,732</div><div class="l">Merged entries in v0.3</div></div>
+    <div class="stat"><div class="n">0</div><div class="l">Cannot-apply / untouched</div></div>
+  </section>
+  <p class="fine" style="text-align:center">13,683 known string offsets &middot; 410,109 bytes changed against the clean base &middot;
+    Flips round trip on a fresh clean copy, byte-identical.</p>
+
+  <h2 id="screenshots">In game, <span class="hot">for real</span></h2>
+  <p class="lede">Real 240x160 GBA captures from the patched game. No mockups.
+    The v0.3 set proves the residual fixes; the v0.2 set covers starter choice,
+    summary, bag, battle, and Pokedex with no text overflow or clipping.</p>
+  <div class="grid">
+    <figure class="shot"><img src="images/hero/dr-chaos-intro-3x.png" alt="Dr. Chaos intro screenshot" width="720" height="480">
+      <figcaption><b>DR. CHAOS</b> opens the game. PROF. OAK is gone. (v0.3)</figcaption></figure>
+    <figure class="shot"><img src="images/hero/bulbazilla-summary-3x.png" alt="Bulbazilla summary screen with renamed type pills" width="720" height="480">
+      <figcaption><b>BULBAZILLA</b> on the summary screen, renamed type pills redrawn. (v0.3)</figcaption></figure>
+    <figure class="shot"><img src="images/hero/panic-town-3x.png" alt="Panic Town sign screenshot" width="720" height="480">
+      <figcaption>PALLET TOWN is now <b>PANIC TOWN</b>. (v0.2)</figcaption></figure>
+    <figure class="shot"><img src="images/hero/battle-3x.png" alt="Battle screen screenshot" width="720" height="480">
+      <figcaption>Battle text rewritten, <b>515 rows</b>. (v0.2)</figcaption></figure>
+    <figure class="shot"><img src="images/v02-04-starter-choice.png" alt="Starter choice in the lab" width="240" height="160">
+      <figcaption>Starter choice, renamed species in the lab.</figcaption></figure>
+    <figure class="shot"><img src="images/v03-05-lab-mon-balls.png" alt="Mon Balls in the lab, v0.3" width="240" height="160">
+      <figcaption>v0.3 residual fix: <b>MON BALLS</b> in the lab.</figcaption></figure>
+    <figure class="shot"><img src="images/v02-07b-battle-move-menu.png" alt="Battle move menu with renamed moves" width="240" height="160">
+      <figcaption>Renamed moves on the fight menu.</figcaption></figure>
+    <figure class="shot"><img src="images/v02-06-bag.png" alt="Bag screen with renamed items" width="240" height="160">
+      <figcaption>Renamed items in the bag: <b>HEAL JUICE</b>, not POTION.</figcaption></figure>
+    <figure class="shot"><img src="images/v02-08-pokedex-entry.png" alt="Pokedex entry screenshot" width="240" height="160">
+      <figcaption><b>386 Pokedex entries</b>, new category and description each.</figcaption></figure>
+    <figure class="shot"><img src="images/v03-03-summary-moves.png" alt="Summary moves screen, v0.3" width="240" height="160">
+      <figcaption>Renamed moves and type pills together. (v0.3)</figcaption></figure>
+    <figure class="shot"><img src="images/v02-02b-dr-chaos-mom.png" alt="Dr. Chaos and Mama screenshot" width="240" height="160">
+      <figcaption>MOM is <b>MAMA</b> now. Everyone got renamed.</figcaption></figure>
+    <figure class="shot"><img src="images/v02-07a-battle-intro.png" alt="Battle intro screenshot" width="240" height="160">
+      <figcaption>Wild encounters, crazy voice from the first line.</figcaption></figure>
+    <figure class="shot wide"><img src="images/type-sheet-renamed.png" alt="All 18 redrawn type icon pills" width="512" height="512">
+      <figcaption style="text-align:center">All <b>18 type icon pills</b> redrawn: BORING, BLAZE, SPLASH, LEAFY, ZAPPY,
+        STONE, EARTH, FROSTY, WINGED, BRAWL, SPOOKY, CREEPY, TOXIC, PSYCHO, METAL, SHADY, DRAKE, GLITCH.</figcaption></figure>
+  </div>
+
+  <h2>Renamed <span class="hot">everything</span></h2>
+  <p class="lede">386 species, 354 moves, 307 items, 643 trainer names, 107 trainer classes,
+    109 locations, 78 abilities, 25 natures, 17 types. Hard-coded mentions in dialogue,
+    signs, and descriptions were swept so the game speaks the new names everywhere.</p>
+  <div class="renames">
+    <div class="rename"><s>BULBASAUR</s><span class="arrow">&rarr;</span><b>BULBAZILLA</b></div>
+    <div class="rename"><s>PIKACHU</s><span class="arrow">&rarr;</span><b>PIKABOOM</b></div>
+    <div class="rename"><s>CHARMANDER</s><span class="arrow">&rarr;</span><b>CHARMABOOM</b></div>
+    <div class="rename"><s>SQUIRTLE</s><span class="arrow">&rarr;</span><b>SQUIRTLET</b></div>
+    <div class="rename"><s>SNORLAX</s><span class="arrow">&rarr;</span><b>SNORLAZY</b></div>
+    <div class="rename"><s>ABRA</s><span class="arrow">&rarr;</span><b>ABRAPOP</b></div>
+    <div class="rename"><s>MASTER BALL</s><span class="arrow">&rarr;</span><b>BOSS BALL</b></div>
+    <div class="rename"><s>POKE BALL</s><span class="arrow">&rarr;</span><b>MON BALL</b></div>
+    <div class="rename"><s>RARE CANDY</s><span class="arrow">&rarr;</span><b>LEVEL CANDY</b></div>
+    <div class="rename"><s>POUND</s><span class="arrow">&rarr;</span><b>RUDE POUND</b></div>
+    <div class="rename"><s>STENCH</s><span class="arrow">&rarr;</span><b>STINK BOMB</b></div>
+    <div class="rename"><s>PRESSURE</s><span class="arrow">&rarr;</span><b>PP TAX</b></div>
+    <div class="rename"><s>PICKUP</s><span class="arrow">&rarr;</span><b>LOOT GOBLIN</b></div>
+    <div class="rename"><s>VIRIDIAN CITY</s><span class="arrow">&rarr;</span><b>VINE CITY</b></div>
+    <div class="rename"><s>CERULEAN CITY</s><span class="arrow">&rarr;</span><b>SPLASH CITY</b></div>
+    <div class="rename"><s>SAFFRON CITY</s><span class="arrow">&rarr;</span><b>PSYCHO CITY</b></div>
+    <div class="rename"><s>BILL</s><span class="arrow">&rarr;</span><b>BYTE</b></div>
+    <div class="rename"><s>GRUNT</s><span class="arrow">&rarr;</span><b>GOONLET</b></div>
+  </div>
+
+  <h2>Apply it in <span class="hot">4 steps</span></h2>
+  <div class="cols">
+    <div class="card">
+      <h3>What you need</h3>
+      <ul>
+        <li>A clean, unedited Pokemon FireRed (USA) ROM, 16,777,216 bytes,
+          SHA1 <code>41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc</code>.
+          No match, do not apply.</li>
+        <li>The <a href="patch/pokemon-firered-all-text-combined-v0.3.ips" download>v0.3 IPS patch</a>
+          (431,364 bytes).</li>
+        <li>Floating IPS (Flips) or any IPS patcher.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>How to apply</h3>
+      <ol>
+        <li>Verify your ROM SHA1 matches.</li>
+        <li>Flips &rarr; Apply Patch &rarr; pick the .ips, then your clean ROM.
+          Save as a new file, never over your only clean copy.</li>
+        <li><strong>Start a new game.</strong> Old saves can show mixed or broken text.</li>
+        <li>Title screen reads <strong>CRAZYRED VERSION</strong>. That is your proof.</li>
+      </ol>
+    </div>
+    <div class="card warn">
+      <h3>Known gaps, honest list</h3>
+      <ul>
+        <li>Status pills (PSN, PAR, BRN, SLP) unverified, no offset invented.</li>
+        <li>MEWTWO CAVE kept its name, consistently, by its own draft.</li>
+        <li>Later regions are encoder and round-trip proven, not all screenshot-proven.</li>
+        <li>Slot machine TOKENS / JACKPOT proven by layer reconstruction, not a capture.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>CrazyRed All-Text Rewrite v0.3 &middot; patch only, no ROM &middot;
+      <a href="patch/pokemon-firered-all-text-combined-v0.3.ips" download>Download patch</a> &middot;
+      <a href="docs/COMBINED-V0.3-REPORT.md">Build report</a> &middot;
+      <a href="docs/SWEEP-AUDIT-4.md">Sweep audit</a> &middot;
+      <a href="docs/V03-PROOF.md">v0.3 proof</a> &middot;
+      <a href="README.md">README</a></p>
+    <p style="margin-top:8px">Fan-made text patch. Not affiliated with Nintendo, Game Freak, or The Pokemon Company.</p>
+  </footer>
+
+</div>
+</body>
+</html>

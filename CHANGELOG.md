@@ -1,0 +1,114 @@
+# Changelog
+
+All notable changes to MuseAi-GBA (Pokemon FireRed: CrazyRed All-Text
+Rewrite) are documented here.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+Every release is patch only: no ROM is included or delivered. The clean base
+for all versions below is Pokemon FireRed (USA), 16,777,216 bytes, SHA1
+`41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. Start a new game after applying a
+new version; do not reuse saves from the unpatched game or an older version.
+
+## [Unreleased]
+
+## [0.3] - 2026-12-25
+
+Patch: `pokemon-firered-all-text-combined-v0.3.ips`, 431,364 bytes, SHA256
+`add20604440505885d73e8d2f67236ba7e8a2de11a919301f2c690eb61e1ce17`.
+
+### Added
+
+- Slot graphics (1 IPS record, 2,006 bytes merged).
+- Renamed type pills graphics (131 IPS records, 2,025 bytes merged).
+
+### Changed
+
+- Batch 10B ending polish applied at 497 existing entry offsets: distinct
+  final sentences rose from 120 to 617, and the most repeated final sentence
+  fell from 105 occurrences to 5. Sweep overlays were not re-applied at those
+  offsets (90 sweep rows polish-protected), so polished text keeps the sweep
+  renames.
+- 21 residual fixes from the v0.2 screenshot proof, including the intro
+  speaker rename to DR. CHAOS, lab POKE BALL mentions corrected to MON BALLS,
+  and old type words corrected to the renamed types in ability, move, and
+  item descriptions.
+- Applied in place rose to 9,422 entries and repointed strings fell to 152
+  (164 pointer updates, 2,312 free-space bytes used), because the polished
+  SEA INCENSE description now fits its budget in place.
+- 410,109 bytes changed against the clean base; 7,909 IPS records.
+
+### Verified
+
+- Header complement pass (0x68).
+- Flips round trip on a fresh clean copy: byte-identical to the internal
+  build.
+- Cannot-apply count: 0.
+
+Full accounting: `docs/COMBINED-V0.3-REPORT.md`. Screenshot proof:
+`docs/V03-PROOF.md`.
+
+## [0.2] - 2026-12-24
+
+Patch: `pokemon-firered-all-text-combined-v0.2.ips`, 426,696 bytes, SHA256
+`8afb0af69cb3397cccd929723764a1096aa128449eb9a9c5013526bacb481fad`.
+First release under the CrazyRed name.
+
+### Added
+
+- All renames approved Dec 24, 2026: 2,026 name slots applied across species,
+  items, moves, abilities, trainer classes and names, locations, natures, and
+  types, plus Easy Chat vocabulary and duplicate name copies synced to the
+  new names.
+- Hard-coded mention sweeps so dialogue, signs, and descriptions speak the
+  new names: location/type/class, species/item/move/ability, trainer, and
+  NPC/region/preset rows merged per offset so no string is written twice.
+- Unused and leftover text rewritten, including Japanese leftovers and
+  placeholder slots; decoration entries renamed.
+- CRAZYRED VERSION title-screen graphics (1 IPS record, 6,489 bytes merged).
+- Repointing to free space for strings that outgrow their original budget:
+  153 strings, 165 pointer updates, 2,396 free-space bytes used.
+
+### Changed
+
+- Final merged entries rose to 9,732, with 9,421 applied in place and 158
+  already identical to the clean segment.
+- Dialogue polish to cut exact-duplicate lines on the worst surfaces.
+- All 15 v0.1 string collisions resolved by identifying the owning string at
+  each offset; the losing duplicate or fragment rows are not written.
+
+### Verified
+
+- Header complement pass (0x68).
+- Flips round trip on a fresh clean copy: byte-identical to the internal
+  build.
+- Cannot-apply count: 0. 406,838 bytes changed against the clean base;
+  7,775 IPS records.
+
+## [0.1] - 2026-12-24
+
+Patch: `pokemon-firered-all-text-combined-v0.1.ips`, 375,942 bytes, SHA256
+`20c5c060d33092c78666c4535e923b2a719a3b0c7e28efab4f9c990c96f1ab9a`.
+
+### Added
+
+- First combined all-text build: 6,560 unique string writes applied in place
+  from 8,159 parsed source rows, covering the Crazy Oak intro, regional
+  dialogue batches, battle and system text, Pokedex categories and
+  descriptions, and item, move, and ability descriptions.
+- 372,073 bytes changed against the clean base; 5,989 IPS records.
+
+### Known limitations
+
+- 15 string collisions skipped whole where source rows overlapped (resolved
+  in v0.2).
+- Name tables (Batch 10C names) not yet applied; decision pending at build
+  time (applied in v0.2).
+- No title graphics or renames yet.
+
+### Verified
+
+- Header complement pass (0x68).
+- Flips round trip on a fresh clean copy: byte-identical to the internal
+  build.
+- Validation failures: 0. Every applied string encoded within its live
+  budget.
