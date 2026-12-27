@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5.3
+# Pokemon Muse v0.5.3.2
 
 Also called PokeMuse. Short name: PK-Ai.
 
@@ -21,15 +21,15 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.3, 2,908,742 bytes, SHA256 984a039449ead9e6ba5035c2ad8cf4260a784bc46be985fa7e825092e20d1fea.
-  Standalone clean-to-v0.5.3 patch. Do not stack it on v0.5.2 or any
-  earlier version or lane patch.
+- The patch file for v0.5.3.2, 2,917,046 bytes, SHA256 585355bd3f9b1e566fa1b13017b1c02a604273225f9e6aa9953461c9b7510a1a.
+  Standalone clean-to-v0.5.3.2 patch. Do not stack it on v0.5.3,
+  v0.5.3.1, or any earlier version or lane patch.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.3 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3.2 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -317,6 +317,38 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.3.2: black markets in, mega stones obtainable, story proven
+
+- Five underground black markets, one-time hard Pokemon, stock
+  1/2/3/4/5 per market (15 total): Celadon Condominiums roof room
+  (KANGAMAMA Lv25, 30000); Mt. Moon B2F deep end (CHANSEYZO and
+  TAUROSZOOM Lv25, 40000 each); Rock Tunnel B1F far east (PINSIREX
+  and KABUTOPOP Lv30, 50000 each, AERODACTO Lv30, 60000); Pokemon
+  Mansion B1F basement (LARVIPOP Lv35 80000, FEEBASPOP Lv25 80000,
+  BAGONPOP Lv35 90000, ABSOLZOOM Lv35 110000); Cerulean Cave B1F
+  past the guard (MEWZILLA, CELEBIPOP, JIRACHIPOP Lv50, 250000
+  each, LATIASZOOM and LATIOSZOOM Lv50, 200000 each). Sequential
+  yes/no offers with preview, not a shop menu. Money checked before
+  the give; sold stock skipped forever on re-talk. This closes the
+  v0.5.3 black-market exclusion (rebuilt in v0.5.3.1, included here).
+- Mega stones obtainable in normal play, one-time gift NPCs:
+  KEY STONE from the scientist in Pewter Museum 1F; BLASTOISINITE
+  from the lifeguard in Cerulean Gym; VENUSAURITE from the gardener
+  in Celadon Gym; CHARIZARDITE from the collector in Cinnabar Gym.
+  Starter holds its stone, in battle open BAG key items and use
+  KEY STONE. Battle-only form, reverts after battle, KEY STONE not
+  consumed. Only the 3 starters have megas.
+- Story quest screenshot-proven: Jenny HQ Black Rocket case, desk
+  ledger, Salvador money trail, Axum forged orders, professor
+  recording confrontation, Jenny evidence-not-enough close, Mewtwo
+  scapegoat cave carving. See `images/v0532-story-montage.png`.
+- Changed vs v0.5.3.1: 1,755 bytes (mega stone givers). Black market
+  merge (v0.5.3.1) changed 6,286 bytes vs v0.5.3. Full detail:
+  `docs/V0532-RECEIPT.md` and `docs/V0531-BLACKMARKET-RECEIPT.md`,
+  screenshots `images/v0532-*.png` and
+  `images/v0531-blackmarket-montage.png`, index
+  `docs/V0532-PROOF.md`.
+
 ### v0.5.3: dialogue, art, megas, mart, regional, story, maptext
 
 - Dialogue and map text: urban trainer classes, 155 names, town and gym
@@ -327,7 +359,8 @@ clean copy of the game and apply the IPS patch to it.
   (DRONIVER + 24 evolutions), 20 modern item icons, trainer MUST
   sprites. The v0.5.2 "fronts only" limit is closed.
 - Megas: battle-only Mega forms for the 3 starters, KEY STONE manual
-  trigger. Mega stones are not obtainable in normal play yet.
+  trigger. (In v0.5.3 the stones were not obtainable yet; v0.5.3.2
+  adds the four gift NPCs above.)
 - Mart and daycare: all 12 Marts gain an upstairs volunteer center
   (move deleter, relearner, tutor); daycare woman in the Cerulean house.
 - Regional variants: Pallet, Fuchsia and Cinnabar wild Pokemon can roll
@@ -341,10 +374,9 @@ clean copy of the game and apply the IPS patch to it.
   detail and honest limits in `docs/V053-RECEIPT.md`, screenshots
   `images/v053-*.png`, index in `docs/V053-PROOF.md`. Space update
   receipt `docs/SPACE-V053-RECEIPT.md`.
-- NOT in v0.5.3: the black market lane. Its free-space claim collides
+- NOT in v0.5.3: the black market lane. Its free-space claim collided
   with regional variant data, so it was excluded rather than shipped
-  broken; rebuild planned as v0.5.3.1. Do not stack the black market
-  lane patch on v0.5.3.
+  broken; rebuilt as v0.5.3.1 and included in v0.5.3.2 above.
 
 ### v0.5.2: phone, PIXIE, cultures, police and rangers
 
@@ -379,14 +411,16 @@ clean copy of the game and apply the IPS patch to it.
 
 ## Known limits, honest list
 
-- v0.5.3: black market is NOT in this release (lane collision with
-  regional data, rebuild as v0.5.3.1). Mega stones are not obtainable
-  in normal play yet; KEY STONE is a manual trigger. Regional variant
-  move/type display in the caught summary is not proven; variants are
-  palette + headband in 3 towns only, and variant backs derive from
-  v0.5.2 backs, not the new art backs. Story quest panels are
-  builder-verified, not each screenshot-proven (phone NEWS is).
+- v0.5.3.2: mega trigger is still manual KEY STONE from the battle
+  bag and costs the item turn; switching out loses the form. Stones
+  are one each per save; losing a stone cannot be re-obtained.
+  Black market offers are sequential yes/no dialogue, not a shop
+  menu. Regional variant move/type display in the caught summary is
+  unproven; variants are palette + headband in 3 towns only.
   Balance is simulation-proven, not a human playthrough.
+
+- Regional variant backs derive from v0.5.2 backs, not the new art
+  backs.
 
 - DRONIVER has a Pokedex page in v0.5: No.387, DELIVERY POKEMON, needs
   National Dex enabled, area map blank, dex list text yellow on striped
@@ -460,6 +494,16 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3.2
+
+Patch `pokemon-muse-v0.5.3.2.ips`, 2,917,046 bytes, SHA256 585355bd3f9b1e566fa1b13017b1c02a604273225f9e6aa9953461c9b7510a1a.
+Standalone clean-to-v0.5.3.2, do not stack on v0.5.3, v0.5.3.1, or
+any lane patch. Start a new game. Five underground black markets
+(1/2/3/4/5 one-time hard Pokemon, from v0.5.3.1), mega stones
+obtainable (KEY STONE Pewter Museum, BLASTOISINITE Cerulean Gym,
+VENUSAURITE Celadon Gym, CHARIZARDITE Cinnabar Gym), story quest
+screenshot-proven. Detail `docs/V0532-RECEIPT.md`. Patch only, no ROM.
 
 ### v0.5.3
 

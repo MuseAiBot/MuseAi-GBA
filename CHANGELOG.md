@@ -11,6 +11,26 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3.2] - 2026-12-26
+
+Patch: `pokemon-muse-v0.5.3.2.ips`, 2,917,046 bytes, SHA256
+`585355bd3f9b1e566fa1b13017b1c02a604273225f9e6aa9953461c9b7510a1a`.
+Standalone clean-to-v0.5.3.2 patch; do not stack on v0.5.3, v0.5.3.1,
+or any lane patch. Start a new game. Includes v0.5.3.1 black markets:
+five underground dealers, stock 1/2/3/4/5, 15 one-time hard Pokemon
+(KANGAMAMA; CHANSEYZO, TAUROSZOOM; PINSIREX, KABUTOPOP, AERODACTO;
+LARVIPOP, FEEBASPOP, BAGONPOP, ABSOLZOOM; MEWZILLA, CELEBIPOP,
+JIRACHIPOP, LATIASZOOM, LATIOSZOOM), sequential yes/no offers, not a
+shop menu. Mega stones obtainable in normal play: KEY STONE Pewter
+Museum, BLASTOISINITE Cerulean Gym, VENUSAURITE Celadon Gym,
+CHARIZARDITE Cinnabar Gym, one each per save; manual KEY STONE battle
+bag trigger costs the item turn. Story quest screenshot-proven
+(Jenny, professor recording, evidence not enough, Mewtwo scapegoat).
+Regional move/type display unproven; balance simulation only, not a
+human playthrough. Full detail `docs/V0532-RECEIPT.md`,
+`docs/V0531-BLACKMARKET-RECEIPT.md`, screenshots `images/v0532-*.png`,
+`docs/V0532-PROOF.md`. Patch only, no ROM.
+
 ## [0.5.3] - 2026-12-26
 
 Patch: `pokemon-muse-v0.5.3.ips`, 2,908,742 bytes, SHA256
