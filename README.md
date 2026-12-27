@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5.3.5
+# Pokemon Muse v0.5.3.6
 
 ![Purple Charizard cover, POKE-META VERSION title screen](images/cover-purple-charizard.png)
 
@@ -23,15 +23,15 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.3.5, 2,937,970 bytes, SHA256 9e8688f9c42aa018d00aa9ffda9d3dd0f99f0ea40cbb7b55c409403929068181.
-  Standalone clean-to-v0.5.3.5 patch. Do not stack it on v0.5.3.4
+- The patch file for v0.5.3.6, 2,937,998 bytes, SHA256 164a76d92b58ae30073f3b3ca3a96e0a1b739dc96bbe52e7d0ab382ea96f9e33.
+  Standalone clean-to-v0.5.3.6 patch. Do not stack it on v0.5.3.5
   or any earlier version or lane patch.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.3.5 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3.6 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -319,6 +319,67 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.3.6: palette soften, Misty and Koga softened
+
+- Pallet boat / Route 21 water softened blue to teal (primary/
+  general slots 4+6, 17 colors, e.g. `#4878d8` to `#388898`).
+  Still clearly water, wave shading intact, surf channel,
+  blockers, and layout untouched. The water palette is global
+  (69 maps), so teal is consistent everywhere; Vermilion and
+  Pewter controls checked.
+- Saffron saturation verdict: garish. secondary/saffron_city
+  slot10, 4 colors toned to warm stone (e.g. `#d89868` to
+  `#c8a078`). Shared only by Saffron City and Connection.
+- Lavender ground compromise: there is no Lavender-only ground
+  slot (shared primary/general slot0, 72 maps). 3 colors to
+  dusty mauve-tan (e.g. `#c8a058` to `#b8a070`); Lavender reads
+  ghost-dusty against plum roofs, Pewter and Viridian controls
+  still warm. A full plum ground needs metatile/layout work,
+  out of palette scope. A stronger variant was render-tested
+  and rejected (gray-washed every town).
+- Palette total: 48 bytes, 24 colors, 2 palette blocks only.
+  No layout, warp, blocker, metatile, script, species-name,
+  trade, or Pokedex changes. Palette renders are ROM palette/
+  grid renders, not emulator captures; no surf/boot test
+  (traversal untouched by construction).
+- Misty softened (trainer 415): battle items Super+Super to
+  Super only; Starmie Lv23 to Lv22, Recover removed,
+  Thunderbolt to Shock Wave (60bp, never misses; Psychic,
+  Water Pulse, and Sitrus kept). Heal cuts alone lost 3
+  segmented tests; the binding wall was the speed plus OHKO
+  race, and Shock Wave lets counters survive one hit and
+  answer.
+- Koga softened (trainer 418): Hyper+Hyper to Super+Super
+  (Full Heal kept). Party, levels, moves, and status
+  untouched, ace Weezing Lv46 kept.
+- Balance evidence: simulation, 1500 runs per variant, same
+  prepared parties: Misty win rate 1.5% to 67.2% (4.78 items
+  avg, 1.97 alive); Koga 54.6% to 72.4% (8.10 items, 2.21
+  alive). Segmented real-input test: Koga WIN in 26 turns,
+  Full Heal x2 plus Hyper x2 (was a loss in 34 turns, 13
+  items). Misty on the shipped build is driver-unproven:
+  scripted driver attempts 4-5 were still losses (driver
+  item/bag fumbles, no status or heal-before-ace human
+  lines); the sim says beatable, item-heavy. Next lever if
+  wanted: Sitrus to Oran or remove the last Super Potion, at
+  the cost of an easier human fight. Not gutted further to
+  fit the driver.
+- Changed vs v0.5.3.5: 55 bytes (palette 48 + balance 7),
+  0 merge conflicts. Flips round trip byte-identical.
+  Everything from v0.5.3.5 is included: layout flooring
+  fixes, Fuchsia/Cinnabar regional proof, flooring recolor,
+  regional PIXIE fix, five black markets, obtainable mega
+  stones, story quest.
+- Proof: `images/v0536-combined-montage.png` (locked purple
+  Charizard cover, palette before/after, balance frames),
+  `images/v0536-palette-montage.png` (Pallet boat teal,
+  Saffron warm stone, Lavender dusty ground, Pewter control;
+  ROM palette/grid renders, not emulator captures), and
+  `images/v0536-balance-montage.png` (Misty lead Wingull
+  Lv20, ace Starmie Lv22, Koga lead Seviper Lv40, ace
+  Weezing Lv46, Koga win final overworld). Full detail:
+  `docs/V0536-RECEIPT.md`, index `docs/V0536-PROOF.md`.
+
 ### v0.5.3.5: layout flooring defects fixed, Fuchsia and Cinnabar regional proof
 
 - Ghost Town / Lavender floating brick fixed: 53 doorstep-pad cells
@@ -505,28 +566,29 @@ clean copy of the game and apply the IPS patch to it.
 
 ## Known limits, honest list
 
-- v0.5.3.5: the Pallet boat blue water rectangle was NOT edited.
-  It is the Route 21 surf channel plus the boat stand tile;
-  narrowing it breaks surf/boat, and within-water swaps render as
-  floating cliff ledges (rejected, shown in the layout montage).
-  A real reshape changes walkable land to water blockers and
-  needs explicit approval plus a surf/boat emulator test;
-  palette-softening the blue is the other route. Layout montages
-  are ROM palette/grid renders, not emulator town captures (the
-  regional montage is real mGBA F12). The merged patch was not
-  emulator boot-checked in a small room this pass. Saffron
-  saturation and Lavender uniform ground await verdict. Older
-  screenshot sections are version history and still show older
-  flooring; current flooring is the v0.5.3.5 montage.
-- Regional variants are now screenshot-proven in all 3 towns
+- v0.5.3.6: teal water is global (69 maps), not Pallet-only;
+  its strength awaits verdict. Lavender ground is a compromise
+  (shared slot, 72 maps): dusty mauve-tan, not full plum; a
+  full plum ground needs metatile/layout work. Palette
+  montages are ROM palette/grid renders, not emulator
+  captures; no surf/boot test this pass (traversal untouched
+  by construction). Misty is sim-beatable at 67.2% but
+  driver-unproven (scripted attempts 4-5 still losses);
+  human difficulty awaits verdict. Koga is a segmented
+  real-input win (26 turns), not a human playthrough.
+  Segmented/scripted disclosure and the bag-count flaw carry
+  over from the v0.5.3.2 playthrough check. Older screenshot
+  sections are version history and still show older palettes;
+  current palette is the v0.5.3.6 montage.
+- Regional variants are screenshot-proven in all 3 towns
   (Pallet PIXIE, Fuchsia BLAZE, Cinnabar WINGED). Summary display
   replaces type2 for variants. Mega trigger is still manual KEY
   STONE from the battle bag and costs the item turn; switching out
   loses the form. Stones are one each per save; losing a stone
   cannot be re-obtained. Black market offers are sequential yes/no
   dialogue, not a shop menu. Variants are palette + headband in 3
-  towns only. Balance is simulation-proven, not a human
-  playthrough.
+  towns only. Balance is simulation plus segmented tests, not a
+  human playthrough.
 
 - Regional variant backs derive from v0.5.2 backs, not the new art
   backs.
@@ -603,6 +665,21 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3.6
+
+Patch `pokemon-muse-v0.5.3.6.ips`, 2,937,998 bytes, SHA256 164a76d92b58ae30073f3b3ca3a96e0a1b739dc96bbe52e7d0ab382ea96f9e33.
+Standalone clean-to-v0.5.3.6, do not stack on v0.5.3.5 or any lane
+patch. Start a new game. Palette soften: Pallet boat/Route 21
+water blue to teal (global, 69 maps), Saffron garish slot toned to
+warm stone, Lavender ground dusty mauve-tan compromise (shared
+slot, 72 maps). Misty softened (Super only, Starmie Lv22, Recover
+removed, Thunderbolt to Shock Wave; sim win 1.5% to 67.2%,
+driver-unproven) and Koga softened (Hyper+Hyper to Super+Super;
+sim 54.6% to 72.4%, segmented real-input win in 26 turns).
+55 bytes changed vs v0.5.3.5, 0 conflicts. Includes v0.5.3.5 layout
+flooring fixes and regional proof. Detail `docs/V0536-RECEIPT.md`.
+Patch only, no ROM.
 
 ### v0.5.3.5
 

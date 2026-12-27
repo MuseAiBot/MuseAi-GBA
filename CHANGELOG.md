@@ -11,6 +11,37 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3.6] - 2026-12-27
+
+Patch: `pokemon-muse-v0.5.3.6.ips`, 2,937,998 bytes, SHA256
+`164a76d92b58ae30073f3b3ca3a96e0a1b739dc96bbe52e7d0ab382ea96f9e33`.
+Standalone clean-to-v0.5.3.6 patch; do not stack on v0.5.3.5 or any
+lane patch. Start a new game. Palette soften (48 bytes, 24 colors,
+2 palette blocks): Pallet boat/Route 21 water blue to teal (17
+colors; water palette global across 69 maps, surf channel and
+layout untouched), Saffron garish slot toned to warm stone (4
+colors, Saffron City plus Connection only), Lavender ground dusty
+mauve-tan compromise (3 colors, shared slot across 72 maps; full
+plum needs metatile/layout work). Balance soften (7 bytes,
+trainers 415/418 only): Misty battle items Super+Super to Super
+only, Starmie Lv23 to Lv22, Recover removed, Thunderbolt to Shock
+Wave; Koga Hyper+Hyper to Super+Super, Full Heal kept, ace
+Weezing Lv46 kept. Simulation 1500 runs per variant: Misty win
+1.5% to 67.2%, Koga 54.6% to 72.4%. Segmented real-input: Koga
+win in 26 turns; Misty driver-unproven (scripted attempts 4-5
+still losses, sim-beatable item-heavy). 55 bytes changed vs
+v0.5.3.5, 0 merge conflicts, Flips round trip byte-identical.
+Includes v0.5.3.5 layout flooring fixes, Fuchsia/Cinnabar
+regional proof, flooring recolor, regional PIXIE fix, five black
+markets, obtainable mega stones, and story quest. Palette
+montages are ROM palette/grid renders, not emulator captures; no
+surf/boot test (traversal untouched by construction). Full detail
+`docs/V0536-RECEIPT.md`, montages
+`images/v0536-combined-montage.png`,
+`images/v0536-palette-montage.png`, and
+`images/v0536-balance-montage.png`, index `docs/V0536-PROOF.md`.
+Patch only, no ROM.
+
 ## [0.5.3.5] - 2026-12-27
 
 Patch: `pokemon-muse-v0.5.3.5.ips`, 2,937,970 bytes, SHA256
