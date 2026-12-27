@@ -11,6 +11,32 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3.5] - 2026-12-27
+
+Patch: `pokemon-muse-v0.5.3.5.ips`, 2,937,970 bytes, SHA256
+`9e8688f9c42aa018d00aa9ffda9d3dd0f99f0ea40cbb7b55c409403929068181`.
+Standalone clean-to-v0.5.3.5 patch; do not stack on v0.5.3.4 or any
+lane patch. Start a new game. Layout flooring defects fixed: Ghost
+Town/Lavender floating brick (53 doorstep-pad cells to parity
+ground, collision/elevation/behavior identical), black voids to
+warm wood/rust (border 143 layouts, SS Anne 8, in-grid 6,585 tiles
+across 128 layouts), weather seams (Route 1 RAIN to SUNNY_CLOUDS,
+Saffron THUNDERSTORM to RAIN, Saffron connection SUNNY to RAIN,
+Water Labyrinth DOWNPOUR to RAIN), Saffron pavement amber/burgundy,
+Lavender tower/roofs deep plum/ghost violet, Game Corner and Mart
+gold restored exact pre-v0.5.3.4. Fuchsia BLAZE and Cinnabar WINGED
+regional variants screenshot-proven with real mGBA F12 captures.
+7,459 bytes changed vs v0.5.3.4, 0 merge conflicts, Flips round
+trip byte-identical. Includes v0.5.3.4 flooring recolor, regional
+PIXIE fix, five black markets, obtainable mega stones, and story
+quest. Pallet boat blue water NOT edited (Route 21 surf channel;
+reshape needs approval plus surf/boat emulator test). Layout
+montage rendered from ROM palettes/map grids, not emulator town
+captures; regional montage is real F12. Full detail
+`docs/V0535-RECEIPT.md`, montages `images/v0535-layout-montage.png`
+and `images/v0535-regional-montage.png`, index
+`docs/V0535-PROOF.md`. Patch only, no ROM.
+
 ## [0.5.3.4] - 2026-12-27
 
 Patch: `pokemon-muse-v0.5.3.4.ips`, 2,920,820 bytes, SHA256

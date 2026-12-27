@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5.3.4
+# Pokemon Muse v0.5.3.5
 
 ![Purple Charizard cover, POKE-META VERSION title screen](images/cover-purple-charizard.png)
 
@@ -23,15 +23,15 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.3.4, 2,920,820 bytes, SHA256 e660fd7fe22c8cf2dcc547ea7c6b120128952edc654cac9d0d856abffb2244ab.
-  Standalone clean-to-v0.5.3.4 patch. Do not stack it on v0.5.3.3
+- The patch file for v0.5.3.5, 2,937,970 bytes, SHA256 9e8688f9c42aa018d00aa9ffda9d3dd0f99f0ea40cbb7b55c409403929068181.
+  Standalone clean-to-v0.5.3.5 patch. Do not stack it on v0.5.3.4
   or any earlier version or lane patch.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.3.4 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3.5 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -319,6 +319,49 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.3.5: layout flooring defects fixed, Fuchsia and Cinnabar regional proof
+
+- Ghost Town / Lavender floating brick fixed: 53 doorstep-pad cells
+  replaced with parity ground, collision, elevation, and behavior
+  identical, no warp, trigger, or object cells touched. Tradeoff:
+  entrances lose the orange cue; one small brick row remains in
+  the render.
+- Black voids fixed: border metatile black to warm wood (143
+  layouts), SS Anne black to rust (8 layouts), in-grid void tiles
+  6,585 across 128 layouts, collision and elevation preserved, 1
+  event void tile skipped. Black pixels: player house 2F
+  13,056 to 0, SS Anne room 26,112 to 0, Mart 16,190 to 1,086,
+  Pewter Gym 10,648 to 2,968.
+- Weather seams fixed (4 header bytes): Route 1 RAIN to
+  SUNNY_CLOUDS (Pallet stays clear; Route 1 loses early rain),
+  Saffron THUNDERSTORM to RAIN, Saffron connection SUNNY to RAIN,
+  Five Island Water Labyrinth DOWNPOUR to RAIN.
+- Saffron pavement gray-tan to amber/burgundy; Lavender tower and
+  roofs to deep plum/ghost violet (Lavender ground is shared tan,
+  unchanged); Game Corner gold accents restored exact
+  pre-v0.5.3.4 (23 colors), Mart shelf gold restored (4 colors),
+  flooring not reverted. 81 colors, 160 bytes, 4 secondary
+  palette blocks only.
+- Fuchsia and Cinnabar regional variants now screenshot-proven
+  (real 25% roll, mGBA F12 captures): Fuchsia REMOZOOM summary
+  METAL/BLAZE, BLAZE FLAME PUNCH PP15/15, ROCK SHOTS super
+  effective only via BLAZE. Cinnabar TENTAKOOL summary
+  ZAPPY/WINGED, WINGED WING WHACK PP35/35, MUD IN EYES no effect
+  only via WINGED. Non-variant encounters also shown. Savestate
+  edits disclosed in the receipt; ROM and roll untouched.
+- Changed vs v0.5.3.4: 7,459 bytes (106 + 7,193 + 160), 0 merge
+  conflicts. Flips round trip byte-identical. Everything from
+  v0.5.3.4 is included: flooring recolor, regional PIXIE fix,
+  five black markets, obtainable mega stones, story quest.
+- Proof: `images/v0535-layout-montage.png` (before/after layout,
+  black-void, weather-seam, Saffron, Lavender, Game Corner, and
+  Mart panels, rendered from ROM palettes and map grids, not
+  emulator town captures; the Pallet boat panel shows the
+  rejected edit, see limits) and
+  `images/v0535-regional-montage.png` (real mGBA F12 captures).
+  Full detail: `docs/V0535-RECEIPT.md`, index
+  `docs/V0535-PROOF.md`.
+
 ### v0.5.3.4: flooring recolor, pale mint and white tile gone
 
 - Palette-only tileset flooring fix. The v0.5.1 autumn recolor and
@@ -462,16 +505,21 @@ clean copy of the game and apply the IPS patch to it.
 
 ## Known limits, honest list
 
-- v0.5.3.4 flooring: Saffron pavement is warmer but still gray-tan;
-  Lavender changed least. Mustard-to-rust is broad (763 colors), so
-  Game Corner and Mart gold accents are duller than before. Older
+- v0.5.3.5: the Pallet boat blue water rectangle was NOT edited.
+  It is the Route 21 surf channel plus the boat stand tile;
+  narrowing it breaks surf/boat, and within-water swaps render as
+  floating cliff ledges (rejected, shown in the layout montage).
+  A real reshape changes walkable land to water blockers and
+  needs explicit approval plus a surf/boat emulator test;
+  palette-softening the blue is the other route. Layout montages
+  are ROM palette/grid renders, not emulator town captures (the
+  regional montage is real mGBA F12). The merged patch was not
+  emulator boot-checked in a small room this pass. Saffron
+  saturation and Lavender uniform ground await verdict. Older
   screenshot sections are version history and still show older
-  flooring, including pre-autumn green frames; current flooring is
-  the v0.5.3.4 montage. The 9-map montage is rendered from ROM
-  palettes and map grids, not 9 separate emulator town captures.
-- v0.5.3.3: only Pallet / PIXIE / STAR SWIFT is screenshot-proven
-  end to end; Fuchsia BLAZE and Cinnabar WINGED share the code
-  paths but are not screenshot-proven here. Summary display
+  flooring; current flooring is the v0.5.3.5 montage.
+- Regional variants are now screenshot-proven in all 3 towns
+  (Pallet PIXIE, Fuchsia BLAZE, Cinnabar WINGED). Summary display
   replaces type2 for variants. Mega trigger is still manual KEY
   STONE from the battle bag and costs the item turn; switching out
   loses the form. Stones are one each per save; losing a stone
@@ -555,6 +603,19 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3.5
+
+Patch `pokemon-muse-v0.5.3.5.ips`, 2,937,970 bytes, SHA256 9e8688f9c42aa018d00aa9ffda9d3dd0f99f0ea40cbb7b55c409403929068181.
+Standalone clean-to-v0.5.3.5, do not stack on v0.5.3.4 or any lane
+patch. Start a new game. Layout flooring defects fixed: Ghost Town
+floating brick gone, black voids to warm wood/rust, weather seams
+smoothed, Saffron amber/burgundy, Lavender plum/violet, Game Corner
+and Mart gold restored. Fuchsia BLAZE and Cinnabar WINGED regional
+variants screenshot-proven (real mGBA F12). Pallet boat water NOT
+edited, see limits. Includes v0.5.3.4 flooring recolor, regional
+PIXIE fix, black markets, mega stones, and story quest. Detail
+`docs/V0535-RECEIPT.md`. Patch only, no ROM.
 
 ### v0.5.3.4
 
