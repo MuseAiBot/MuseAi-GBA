@@ -1,4 +1,6 @@
-# Pokemon Muse v0.5.3.2
+# Pokemon Muse v0.5.3.3
+
+![Purple Charizard cover, POKE-META VERSION title screen](images/cover-purple-charizard.png)
 
 Also called PokeMuse. Short name: PK-Ai.
 
@@ -21,15 +23,15 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.3.2, 2,917,046 bytes, SHA256 585355bd3f9b1e566fa1b13017b1c02a604273225f9e6aa9953461c9b7510a1a.
-  Standalone clean-to-v0.5.3.2 patch. Do not stack it on v0.5.3,
-  v0.5.3.1, or any earlier version or lane patch.
+- The patch file for v0.5.3.3, 2,917,540 bytes, SHA256 3e4b4fb0e081ee167cc933b75de38ff123d9361cdfbd9799502723cb6d6088da.
+  Standalone clean-to-v0.5.3.3 patch. Do not stack it on v0.5.3.2
+  or any earlier version or lane patch.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.3.2 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3.3 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -317,6 +319,29 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.3.3: regional PIXIE summary, STAR SWIFT persists, DRAKE CLAW immunity
+
+- Regional fix, screenshot-proven end to end for Pallet / PIXIE /
+  STAR SWIFT: a caught variant REMOZOOM Lv17 summary shows TYPE
+  METAL / PIXIE and STAR SWIFT (PIXIE) PP19/20 in its move list.
+  The regional move now applies at creation and again when the mon
+  is given to the player, so it persists through catch into the
+  party summary. In battle, DRAKE CLAW against the variant showed
+  "No effect": PIXIE immunity to Dragon holds.
+- Root causes fixed: the summary screen copied displayed types from
+  species data and never showed PIXIE; the regional move applied at
+  wild-generate time could be missing from the caught summary.
+  Battle type and effectiveness already worked in v0.5.3.2 and no
+  effectiveness entries changed.
+- Fuchsia BLAZE / FLAME PUNCH and Cinnabar WINGED / WING WHACK share
+  the same code paths and tables but were not screenshot-proven in
+  this pass. Summary display replaces type2 for variants; the
+  species second type is not shown for a variant.
+- Everything from v0.5.3.2 is included: five black markets,
+  obtainable mega stones, story quest. Changed vs v0.5.3.2: 488
+  bytes. Full detail: `docs/V0533-RECEIPT.md`, screenshots
+  `images/v0533-regional-montage.png`, index `docs/V0533-PROOF.md`.
+
 ### v0.5.3.2: black markets in, mega stones obtainable, story proven
 
 - Five underground black markets, one-time hard Pokemon, stock
@@ -411,13 +436,16 @@ clean copy of the game and apply the IPS patch to it.
 
 ## Known limits, honest list
 
-- v0.5.3.2: mega trigger is still manual KEY STONE from the battle
-  bag and costs the item turn; switching out loses the form. Stones
-  are one each per save; losing a stone cannot be re-obtained.
-  Black market offers are sequential yes/no dialogue, not a shop
-  menu. Regional variant move/type display in the caught summary is
-  unproven; variants are palette + headband in 3 towns only.
-  Balance is simulation-proven, not a human playthrough.
+- v0.5.3.3: only Pallet / PIXIE / STAR SWIFT is screenshot-proven
+  end to end; Fuchsia BLAZE and Cinnabar WINGED share the code
+  paths but are not screenshot-proven here. Summary display
+  replaces type2 for variants. Mega trigger is still manual KEY
+  STONE from the battle bag and costs the item turn; switching out
+  loses the form. Stones are one each per save; losing a stone
+  cannot be re-obtained. Black market offers are sequential yes/no
+  dialogue, not a shop menu. Variants are palette + headband in 3
+  towns only. Balance is simulation-proven, not a human
+  playthrough.
 
 - Regional variant backs derive from v0.5.2 backs, not the new art
   backs.
@@ -494,6 +522,16 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3.3
+
+Patch `pokemon-muse-v0.5.3.3.ips`, 2,917,540 bytes, SHA256 3e4b4fb0e081ee167cc933b75de38ff123d9361cdfbd9799502723cb6d6088da.
+Standalone clean-to-v0.5.3.3, do not stack on v0.5.3.2 or any lane
+patch. Start a new game. Regional fix: caught Pallet variant summary
+shows PIXIE type, STAR SWIFT persists through catch, DRAKE CLAW has
+no effect on the PIXIE variant, all screenshot-proven. Includes
+v0.5.3.2 black markets, mega stones, and story quest. Detail
+`docs/V0533-RECEIPT.md`. Patch only, no ROM.
 
 ### v0.5.3.2
 

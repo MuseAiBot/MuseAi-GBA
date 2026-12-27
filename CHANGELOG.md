@@ -11,6 +11,24 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3.3] - 2026-12-27
+
+Patch: `pokemon-muse-v0.5.3.3.ips`, 2,917,540 bytes, SHA256
+`3e4b4fb0e081ee167cc933b75de38ff123d9361cdfbd9799502723cb6d6088da`.
+Standalone clean-to-v0.5.3.3 patch; do not stack on v0.5.3.2 or any
+lane patch. Start a new game. Regional fix, screenshot-proven end to
+end for Pallet / PIXIE / STAR SWIFT: caught variant REMOZOOM summary
+shows TYPE METAL / PIXIE, STAR SWIFT persists through catch into the
+summary move list, and DRAKE CLAW showed no effect on the PIXIE
+variant in battle. Fuchsia BLAZE / FLAME PUNCH and Cinnabar WINGED /
+WING WHACK share the same code paths but were not screenshot-proven
+here. Includes v0.5.3.2 five black markets, obtainable mega stones,
+and story quest. Manual KEY STONE trigger, one stone each, black
+market sequential yes/no, and simulation-only balance limits remain.
+Full detail `docs/V0533-RECEIPT.md`, screenshots
+`images/v0533-regional-montage.png`, index `docs/V0533-PROOF.md`.
+Patch only, no ROM.
+
 ## [0.5.3.2] - 2026-12-26
 
 Patch: `pokemon-muse-v0.5.3.2.ips`, 2,917,046 bytes, SHA256
