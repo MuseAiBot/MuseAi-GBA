@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5.3.3
+# Pokemon Muse v0.5.3.4
 
 ![Purple Charizard cover, POKE-META VERSION title screen](images/cover-purple-charizard.png)
 
@@ -23,15 +23,15 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.3.3, 2,917,540 bytes, SHA256 3e4b4fb0e081ee167cc933b75de38ff123d9361cdfbd9799502723cb6d6088da.
-  Standalone clean-to-v0.5.3.3 patch. Do not stack it on v0.5.3.2
+- The patch file for v0.5.3.4, 2,920,820 bytes, SHA256 e660fd7fe22c8cf2dcc547ea7c6b120128952edc654cac9d0d856abffb2244ab.
+  Standalone clean-to-v0.5.3.4 patch. Do not stack it on v0.5.3.3
   or any earlier version or lane patch.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.3.3 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3.4 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -319,6 +319,32 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.3.4: flooring recolor, pale mint and white tile gone
+
+- Palette-only tileset flooring fix. The v0.5.1 autumn recolor and
+  the v0.5.2 town tint both skipped low-saturation colors, so pale
+  mint/cyan ground, washed white/gray pavement, near-white indoor
+  grid tile, flat blue rugs, and mustard tile survived. v0.5.3.4
+  recolors them: 67 tileset palette blocks, 2,081 colors changed
+  (1,127 pale cool ground to cream, 763 indoor mustard to rust, 187
+  indoor blue rug to burgundy, 4 saturated green to amber).
+- Changed vs v0.5.3.3: 4,141 bytes, all inside tileset palette
+  blocks. No map layout, warp, trigger, metatile, script, species
+  name, trade, gift, evolution, or Pokedex bytes were intended to
+  change. Outdoor blue water and roofs left alone; blue recolor was
+  limited to indoor tilesets.
+- Proof: `images/v0534-flooring-montage.png`, 9 maps before/after
+  (Pallet, Viridian, Pewter, Lavender, Saffron, Center, Mart, Game
+  Corner, Lab), rendered from ROM palettes and map grids, not 9
+  separate emulator town captures. Pallet mint ground is cream,
+  Viridian/Pewter white pavement is tan, Center blue rugs are
+  burgundy, Mart pale floor is tan/rust, Game Corner gold zigzag is
+  rust/brown, Lab white tile is cream.
+- Everything from v0.5.3.3 is included: regional PIXIE summary fix,
+  STAR SWIFT persists, five black markets, obtainable mega stones,
+  story quest. Full detail: `docs/V0534-RECEIPT.md`, index
+  `docs/V0534-PROOF.md`.
+
 ### v0.5.3.3: regional PIXIE summary, STAR SWIFT persists, DRAKE CLAW immunity
 
 - Regional fix, screenshot-proven end to end for Pallet / PIXIE /
@@ -436,6 +462,13 @@ clean copy of the game and apply the IPS patch to it.
 
 ## Known limits, honest list
 
+- v0.5.3.4 flooring: Saffron pavement is warmer but still gray-tan;
+  Lavender changed least. Mustard-to-rust is broad (763 colors), so
+  Game Corner and Mart gold accents are duller than before. Older
+  screenshot sections are version history and still show older
+  flooring, including pre-autumn green frames; current flooring is
+  the v0.5.3.4 montage. The 9-map montage is rendered from ROM
+  palettes and map grids, not 9 separate emulator town captures.
 - v0.5.3.3: only Pallet / PIXIE / STAR SWIFT is screenshot-proven
   end to end; Fuchsia BLAZE and Cinnabar WINGED share the code
   paths but are not screenshot-proven here. Summary display
@@ -522,6 +555,16 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3.4
+
+Patch `pokemon-muse-v0.5.3.4.ips`, 2,920,820 bytes, SHA256 e660fd7fe22c8cf2dcc547ea7c6b120128952edc654cac9d0d856abffb2244ab.
+Standalone clean-to-v0.5.3.4, do not stack on v0.5.3.3 or any lane
+patch. Start a new game. Flooring recolor: palette-only fix across
+67 tileset blocks, 2,081 colors, pale mint/white pavement and tile
+to cream/tan, indoor blue rugs to burgundy, mustard to rust.
+Includes v0.5.3.3 regional PIXIE fix, black markets, mega stones,
+and story quest. Detail `docs/V0534-RECEIPT.md`. Patch only, no ROM.
 
 ### v0.5.3.3
 

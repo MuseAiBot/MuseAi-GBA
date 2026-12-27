@@ -11,6 +11,23 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3.4] - 2026-12-27
+
+Patch: `pokemon-muse-v0.5.3.4.ips`, 2,920,820 bytes, SHA256
+`e660fd7fe22c8cf2dcc547ea7c6b120128952edc654cac9d0d856abffb2244ab`.
+Standalone clean-to-v0.5.3.4 patch; do not stack on v0.5.3.3 or any
+lane patch. Start a new game. Flooring recolor, palette-only: 67
+tileset palette blocks, 2,081 colors changed (pale cool ground to
+cream, indoor mustard to rust, indoor blue rug to burgundy, last
+saturated green to amber), 4,141 bytes changed vs v0.5.3.3, all
+inside tileset palette blocks. No map layout, warp, trigger,
+metatile, or script bytes intended to change. Includes v0.5.3.3
+regional PIXIE summary fix, five black markets, obtainable mega
+stones, and story quest. Saffron still gray-tan, Lavender changed
+least, mustard-to-rust broad. Full detail `docs/V0534-RECEIPT.md`,
+montage `images/v0534-flooring-montage.png`, index
+`docs/V0534-PROOF.md`. Patch only, no ROM.
+
 ## [0.5.3.3] - 2026-12-27
 
 Patch: `pokemon-muse-v0.5.3.3.ips`, 2,917,540 bytes, SHA256
