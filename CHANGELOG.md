@@ -11,6 +11,41 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3.7] - 2026-12-27
+
+Patch: `pokemon-muse-v0.5.3.7.ips`, 2,961,582 bytes, SHA256
+`33b25fb1b6b373f67ba61812b34705973476fea16cfebd42c469df78aa4e5f1d`.
+Standalone clean-to-v0.5.3.7 patch; do not stack on v0.5.3.6 or any
+lane patch. Start a new game. Five lanes merged, 37,128 bytes
+changed vs v0.5.3.6, Flips round trip byte-identical. Palette:
+water teal one step stronger everywhere (main `#388898` to
+`#309888`); Lavender Town ground ghost-plum, Lavender-only
+(cloned metatiles plus secondary palette slot 7), traversal
+asserted identical cell by cell, Pewter/Viridian controls
+pixel-identical; Lavender proof is ROM renders plus traversal
+identity plus boot, no emulator walk this round, small tan
+slivers at some cliff/tree bases. Balance: Misty Starmie held
+item Sitrus to Oran; Difficulty Desk reconnected, Easy prompt
+proven live; Misty driver win 14 turns, 1 completed attempt,
+sim 78.0%; Koga untouched; segmented proof, not a continuous
+playthrough. New battle-only megas BANANASAUR (Tropiusy 369
+plus BANANASAURITE, Safari Entrance ranger gift) and
+HEARTTHROB (Luvdiscpop 325 plus HEARTTHROBITE, Vermilion
+House1 fisher gift), held stone plus KEY STONE, battle RAM
+only, stones one each. Reversible Eevee: KEY STONE cycles
+Eevee/Vaporeon/Jolteon/Flareon/Espeon/Umbreon forms in battle
+RAM only, no held stone; only Eevee to Vaporeon to Eevee
+proven live end to end on the merged ROM; HP box display lags
+while shifted and ending/switching while shifted can leave
+party HP above max until healed or shifted back. Manual KEY
+STONE costs the item turn, switching out loses the form.
+Decisions pack (`docs/V0537-DECISIONS.md`) is recommendations
+only: patch free forever, official scope B, two-mode
+difficulty; picks are Git-FED's. Full detail
+`docs/V0537-RECEIPT.md`, montage
+`images/v0537-combined-montage.png`, index
+`docs/V0537-PROOF.md`. Patch only, no ROM.
+
 ## [0.5.3.6] - 2026-12-27
 
 Patch: `pokemon-muse-v0.5.3.6.ips`, 2,937,998 bytes, SHA256

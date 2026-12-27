@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5.3.6
+# Pokemon Muse v0.5.3.7
 
 ![Purple Charizard cover, POKE-META VERSION title screen](images/cover-purple-charizard.png)
 
@@ -23,15 +23,15 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.3.6, 2,937,998 bytes, SHA256 164a76d92b58ae30073f3b3ca3a96e0a1b739dc96bbe52e7d0ab382ea96f9e33.
-  Standalone clean-to-v0.5.3.6 patch. Do not stack it on v0.5.3.5
+- The patch file for v0.5.3.7, 2,961,582 bytes, SHA256 33b25fb1b6b373f67ba61812b34705973476fea16cfebd42c469df78aa4e5f1d.
+  Standalone clean-to-v0.5.3.7 patch. Do not stack it on v0.5.3.6
   or any earlier version or lane patch.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.3.6 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3.7 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -319,6 +319,63 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.3.7: Eevee form shift, BANANASAUR and HEARTTHROB megas, Lavender plum
+
+Five lanes merged, 37,128 bytes changed vs v0.5.3.6, Flips round
+trip byte-identical. Everything from v0.5.3.6 is included.
+
+- Palette: water teal strengthened one more step everywhere
+  (main `#388898` to `#309888`). Lavender Town ground is now
+  ghost-plum, Lavender-only (cloned metatiles plus secondary
+  palette slot 7, now in use), replacing the v0.5.3.6 dusty
+  compromise. Traversal asserted identical cell by cell
+  (collision/elevation/behavior, warp cells byte-identical).
+  Pewter and Viridian control renders pixel-identical. Lavender
+  proof is ROM renders plus asserted traversal identity plus
+  boot; no emulator walk into Lavender Town this round. Small
+  tan slivers remain at some cliff/tree bases in Lavender
+  (uncloned edge metatiles).
+- Balance: Misty Starmie held item Sitrus to Oran (1 byte).
+  Difficulty Desk reconnected (Pallet lady script pointer
+  restored), Easy prompt proven live. Misty driver WIN proven
+  on the lane (14 turns, 1 completed attempt; sim 78.0% for the
+  prepared party). Koga untouched. Balance proof is segmented,
+  one prepared party, scripted driver, not a continuous
+  playthrough and not a human hand.
+- Two new battle-only mega forms via held stone plus KEY STONE,
+  with move/name/ability/type/stat swaps in battle RAM only:
+  BANANASAUR (Tropiusy 369 plus BANANASAURITE) and HEARTTHROB
+  (Luvdiscpop 325 plus HEARTTHROBITE). Stones are one-time
+  gifts (Safari Entrance ranger, Vermilion House1 fisher).
+  Merged-ROM live regression drove Tropius BANANASAUR through
+  the merged handler with exact expected stats/moves; Luvdisc
+  HEARTTHROB was proven on its lane.
+- Reversible Eevee: KEY STONE in battle cycles the Eevee line
+  Eevee to Vaporeon to Eevee to Jolteon to Eevee to Flareon to
+  Eevee to Espeon to Eevee to Umbreon to Eevee, battle RAM
+  only, party species never written, no held stone needed.
+  Only Eevee to Vaporeon to Eevee is proven live end to end on
+  the merged ROM (sprite, stats, ability, types, party HP
+  128/130 after shift-back, summary normal). The other four
+  shifts use the same code path and form table but were not
+  each driven live.
+- Decisions pack (`docs/V0537-DECISIONS.md`, recommendations
+  only, picks are Git-FED's): patch free forever, never sell
+  ROM/patch/builds; sell only what Git-FED owns (original
+  guide/art, subscription perks on his one shop). Official
+  scope B recommended (polish plus one bounded content batch,
+  then declare official; evidence-archive story batch
+  recommended inside B). Difficulty two-mode (Story default,
+  opt-in Hard from items/AI/status/berries/ace movesets, no
+  level inflation).
+- Proof: `images/v0537-combined-montage.png` (locked purple
+  Charizard cover, boot title, KEY STONE description, palette
+  renders, Misty win plus Difficulty Desk, BANANASAUR and
+  HEARTTHROB, gifts, Eevee forms sheet, merged Eevee shift
+  there and back, party after, mega regression, summary).
+  Full detail: `docs/V0537-RECEIPT.md`, index
+  `docs/V0537-PROOF.md`, decisions `docs/V0537-DECISIONS.md`.
+
 ### v0.5.3.6: palette soften, Misty and Koga softened
 
 - Pallet boat / Route 21 water softened blue to teal (primary/
@@ -566,29 +623,37 @@ clean copy of the game and apply the IPS patch to it.
 
 ## Known limits, honest list
 
-- v0.5.3.6: teal water is global (69 maps), not Pallet-only;
-  its strength awaits verdict. Lavender ground is a compromise
-  (shared slot, 72 maps): dusty mauve-tan, not full plum; a
-  full plum ground needs metatile/layout work. Palette
-  montages are ROM palette/grid renders, not emulator
-  captures; no surf/boot test this pass (traversal untouched
-  by construction). Misty is sim-beatable at 67.2% but
-  driver-unproven (scripted attempts 4-5 still losses);
-  human difficulty awaits verdict. Koga is a segmented
-  real-input win (26 turns), not a human playthrough.
-  Segmented/scripted disclosure and the bag-count flaw carry
-  over from the v0.5.3.2 playthrough check. Older screenshot
-  sections are version history and still show older palettes;
-  current palette is the v0.5.3.6 montage.
-- Regional variants are screenshot-proven in all 3 towns
-  (Pallet PIXIE, Fuchsia BLAZE, Cinnabar WINGED). Summary display
-  replaces type2 for variants. Mega trigger is still manual KEY
-  STONE from the battle bag and costs the item turn; switching out
-  loses the form. Stones are one each per save; losing a stone
-  cannot be re-obtained. Black market offers are sequential yes/no
-  dialogue, not a shop menu. Variants are palette + headband in 3
-  towns only. Balance is simulation plus segmented tests, not a
-  human playthrough.
+- v0.5.3.7 Eevee: only Eevee to Vaporeon to Eevee proven live
+  end to end on the merged ROM. Jolteon/Flareon/Espeon/Umbreon
+  shifts use the same code path and form table but were not
+  each driven live. Battle HP box numbers lag the real values
+  while shifted (display only). If a battle ends or you switch
+  out while shifted (e.g. win as Vaporeon), party HP can sit
+  above party max (observed 203/130) until healed or shifted
+  back in a later battle; no crash observed. Shift back before
+  ending the battle to avoid it.
+- v0.5.3.7 palette/balance: Lavender proof is ROM renders plus
+  asserted traversal identity plus boot, no emulator walk into
+  Lavender Town this round; small tan slivers remain at some
+  cliff/tree bases. Teal and plum strength are the lane picks.
+  Balance is segmented proof, one prepared party, scripted
+  driver, not a continuous playthrough and not a human hand;
+  Misty win is 1 completed driver attempt. Difficulty Desk
+  Easy prompt proven live; kit-grant branches and NG+ desk
+  byte/pointer-verified, not played through. Difficulty is a
+  starting-kit choice, not an AI/level switch.
+- v0.5.3.7 decisions are recommendations only. Free/paid,
+  official scope, and difficulty picks are Git-FED's; nothing
+  was sold or paywalled.
+- Mega forms (all 5) and Eevee forms are battle-only: no
+  Pokedex entry, no summary/party/PC form, no evolution
+  animation. Mega trigger is manual KEY STONE from the battle
+  bag and costs the item turn; switching out loses the form.
+  Stones are one each per save; losing a stone cannot be
+  re-obtained. Black market offers are sequential yes/no
+  dialogue, not a shop menu. Regional variants are palette
+  plus headband in 3 towns only. Older screenshot sections
+  are version history and still show older palettes.
 
 - Regional variant backs derive from v0.5.2 backs, not the new art
   backs.
@@ -665,6 +730,21 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3.7
+
+Patch `pokemon-muse-v0.5.3.7.ips`, 2,961,582 bytes, SHA256 33b25fb1b6b373f67ba61812b34705973476fea16cfebd42c469df78aa4e5f1d.
+Standalone clean-to-v0.5.3.7, do not stack on v0.5.3.6 or any lane
+patch. Start a new game. Five lanes merged: teal water one step
+stronger, Lavender ground ghost-plum Lavender-only (renders plus
+traversal identity, no emulator walk); Misty Sitrus to Oran and
+Difficulty Desk reconnected (segmented driver win, 14 turns);
+BANANASAUR and HEARTTHROB battle-only megas with one-time gift
+stones; reversible Eevee KEY STONE form cycle (only Eevee to
+Vaporeon to Eevee proven live merged; HP display lag and
+end-while-shifted HP above max disclosed); decisions pack
+recommendations only, picks are Git-FED's. 37,128 bytes changed
+vs v0.5.3.6. Detail `docs/V0537-RECEIPT.md`. Patch only, no ROM.
 
 ### v0.5.3.6
 
