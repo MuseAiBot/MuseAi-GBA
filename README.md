@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5.2
+# Pokemon Muse v0.5.3
 
 Also called PokeMuse. Short name: PK-Ai.
 
@@ -21,14 +21,15 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.2, 1,706,219 bytes, SHA256 4fefa55754954cb9a189151a3dbf0c5b61717a2a7c173e7623f1cef07f15f143.
-  Standalone clean-to-v0.5.2 patch. Do not stack it on v0.4, v0.5, or v0.5.1.
+- The patch file for v0.5.3, 2,908,742 bytes, SHA256 984a039449ead9e6ba5035c2ad8cf4260a784bc46be985fa7e825092e20d1fea.
+  Standalone clean-to-v0.5.3 patch. Do not stack it on v0.5.2 or any
+  earlier version or lane patch.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.2 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -316,6 +317,35 @@ clean copy of the game and apply the IPS patch to it.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
 
+### v0.5.3: dialogue, art, megas, mart, regional, story, maptext
+
+- Dialogue and map text: urban trainer classes, 155 names, town and gym
+  culture lines, police quest text, 119 texts shortened, town culture
+  banners, autumn Town Map and Fly screens (teal water, burgundy bar,
+  PANIC/JACMEL labels).
+- Art: back, shiny and party-icon sprites for all 25 Muse4 species
+  (DRONIVER + 24 evolutions), 20 modern item icons, trainer MUST
+  sprites. The v0.5.2 "fronts only" limit is closed.
+- Megas: battle-only Mega forms for the 3 starters, KEY STONE manual
+  trigger. Mega stones are not obtainable in normal play yet.
+- Mart and daycare: all 12 Marts gain an upstairs volunteer center
+  (move deleter, relearner, tutor); daycare woman in the Cerulean house.
+- Regional variants: Pallet, Fuchsia and Cinnabar wild Pokemon can roll
+  a regional variant (25%, palette + headband, no new species slots).
+- Story: Black Rocket, professor recording, police evidence-not-enough,
+  Mewtwo scapegoat, phone BLACK NEWS.
+- Balance: trainer curve retuned +12%, capped at level 92 (simulation
+  proven, not a human playthrough).
+- Changed vs v0.5.2: 2,112,945 bytes. Patch is large because regional
+  variant tiles are about 1.95M changed bytes of sprite data. Full
+  detail and honest limits in `docs/V053-RECEIPT.md`, screenshots
+  `images/v053-*.png`, index in `docs/V053-PROOF.md`. Space update
+  receipt `docs/SPACE-V053-RECEIPT.md`.
+- NOT in v0.5.3: the black market lane. Its free-space claim collides
+  with regional variant data, so it was excluded rather than shipped
+  broken; rebuild planned as v0.5.3.1. Do not stack the black market
+  lane patch on v0.5.3.
+
 ### v0.5.2: phone, PIXIE, cultures, police and rangers
 
 - SMARTPHONE bag USE opens MUSE PHONE: autumn home, then a real 3x3 app
@@ -349,6 +379,15 @@ clean copy of the game and apply the IPS patch to it.
 
 ## Known limits, honest list
 
+- v0.5.3: black market is NOT in this release (lane collision with
+  regional data, rebuild as v0.5.3.1). Mega stones are not obtainable
+  in normal play yet; KEY STONE is a manual trigger. Regional variant
+  move/type display in the caught summary is not proven; variants are
+  palette + headband in 3 towns only, and variant backs derive from
+  v0.5.2 backs, not the new art backs. Story quest panels are
+  builder-verified, not each screenshot-proven (phone NEWS is).
+  Balance is simulation-proven, not a human playthrough.
+
 - DRONIVER has a Pokedex page in v0.5: No.387, DELIVERY POKEMON, needs
   National Dex enabled, area map blank, dex list text yellow on striped
   rows and hard to read. The 24 new evolutions (slots 253-276) have no
@@ -361,10 +400,9 @@ clean copy of the game and apply the IPS patch to it.
   No PIXIE TM, tutor entry or learnset additions; Hidden Power and
   Conversion still cannot produce PIXIE.
 - Phone apps are real navigable script UI, not full graphical phone
-  screens. Muse4 back, shiny and party-icon sprites are still owed;
-  integrated fronts only. Item icons are crude in places.
-- Town culture identity is palette plus phone/TV text plus design
-  docs, not a full dialogue/sign/quest/gym rewrite yet. Town names
+  screens. Item icons are crude in places.
+- Town culture identity is palette plus phone/TV text plus v0.5.3
+  dialogue and banners, not a full sign/quest/gym rewrite. Town names
   not renamed. Sevii culture tints not implemented.
 - Police limits: Jenny uses Woman2 overworld graphics; corrupt
   officer battle reuses Rocket grunt trainer 372 (class/name/pic are
@@ -422,6 +460,17 @@ clean copy of the game and apply the IPS patch to it.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3
+
+Patch `pokemon-muse-v0.5.3.ips`, 2,908,742 bytes, SHA256 984a039449ead9e6ba5035c2ad8cf4260a784bc46be985fa7e825092e20d1fea.
+Standalone clean-to-v0.5.3, do not stack on v0.5.2 or any lane patch.
+Dialogue/maptext, back/shiny/party-icon art for 25 species, 20 item
+icons, starter megas (KEY STONE manual, stones not obtainable yet),
+12 Mart upstairs volunteer centers, Cerulean daycare, regional
+variants in Pallet/Fuchsia/Cinnabar, story arc, balance +12% cap 92.
+Black market NOT included. Detail `docs/V053-RECEIPT.md`. Patch only,
+no ROM.
 
 ### v0.5.2
 

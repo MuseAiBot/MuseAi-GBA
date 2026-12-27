@@ -11,6 +11,27 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-26
+
+Patch: `pokemon-muse-v0.5.3.ips`, 2,908,742 bytes, SHA256
+`984a039449ead9e6ba5035c2ad8cf4260a784bc46be985fa7e825092e20d1fea`.
+Standalone clean-to-v0.5.3 patch; do not stack on v0.5.2 or any lane
+patch. Start a new game. Seven lanes merged on v0.5.2, 2,112,945 bytes
+changed vs v0.5.2, Flips round trip byte-identical: dialogue/maptext
+(urban classes, 155 names, town/gym culture, police quest, 119 texts
+shortened, autumn Town Map/Fly), art (back/shiny/party-icon sprites
+25/25, 20 item icons), balance (+12%, cap 92, simulation only), starter
+megas (battle-only, KEY STONE manual trigger, stones not obtainable in
+normal play yet), mart/daycare (12 Mart upstairs volunteer centers,
+Cerulean daycare), regional variants (Pallet/Fuchsia/Cinnabar, 25%
+roll, palette + headband; move/type display unproven), story (Black
+Rocket, professor recording, police evidence-not-enough, Mewtwo
+scapegoat; quest panels not each screenshot-proven). Black market lane
+NOT included: its free-space claim collides with regional data,
+rebuild planned as v0.5.3.1. Full detail `docs/V053-RECEIPT.md`,
+screenshots `images/v053-*.png`, `docs/V053-PROOF.md`. Patch only,
+no ROM.
+
 ## [0.5.2] - 2026-12-26
 
 Patch: `pokemon-muse-v0.5.2.ips`, 1,706,219 bytes, SHA256
