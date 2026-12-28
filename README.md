@@ -1,4 +1,4 @@
-# Pokemon Muse v0.5.3.7
+# Pokemon Muse v0.5.3.9
 
 ![Purple Charizard cover, POKE-META VERSION title screen](images/cover-purple-charizard.png)
 
@@ -23,15 +23,18 @@ clean copy of the game and apply the IPS patch to it.
   bytes, SHA1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`. If your copy does
   not match this SHA1 exactly, the patch was not built for it. Do not
   apply it.
-- The patch file for v0.5.3.7, 2,961,582 bytes, SHA256 33b25fb1b6b373f67ba61812b34705973476fea16cfebd42c469df78aa4e5f1d.
-  Standalone clean-to-v0.5.3.7 patch. Do not stack it on v0.5.3.6
-  or any earlier version or lane patch.
+- The patch file for v0.5.3.9, 2,990,430 bytes, SHA256 c11ab802a41ced12ecfd8ea556fed4889103ecd40d3dcf15e9ca6e8197689c1f.
+  Standalone clean-to-v0.5.3.9 patch. Do not stack it on v0.5.3.8,
+  v0.5.3.7, or any earlier version or lane patch. The dystopia-only
+  v0.5.3.8 patch (2,977,496 bytes, SHA256 9d3c63a684b350fd0b9f176e2e8cc2424a963f607bb411f7e840cd96a4dfcfbb) is also in
+  `patch/` and in its own release; it is standalone too, and the
+  two patches do not stack on each other.
 - Floating IPS (Flips) or any IPS patcher.
 
 ## How to apply with Flips
 
 1. Verify your ROM SHA1 matches the value above.
-2. Open Flips, choose Apply Patch, select the v0.5.3.7 IPS patch, then select
+2. Open Flips, choose Apply Patch, select the v0.5.3.9 IPS patch, then select
    your clean ROM. Save the result as a new file. Never patch over your
    only clean copy.
 3. **Start a new game.** Do not load a save made on the unpatched game or
@@ -318,6 +321,46 @@ clean copy of the game and apply the IPS patch to it.
   beach, seafloor, river, sky, stars, Pokecenter, tiles, simple.
 - Dark UI lanes under all of it: battle, menus, status icons, summary
   and Pokedex, and system screens.
+
+### v0.5.3.9: dystopia plus survival (v0.5.3.8 dystopia inside)
+
+Two releases in one step. v0.5.3.8 is the dystopia build;
+v0.5.3.9 is dystopia plus survival and is the current version.
+Both are standalone clean FireRed (USA) v1.0 patches; do not
+stack them on each other or on v0.5.3.7. Start a new game.
+27,923 bytes changed vs v0.5.3.7, 0 merge conflicts, Flips round
+trip byte-identical for both patches. Everything from v0.5.3.7
+is included.
+
+- v0.5.3.8 dystopia, existing interiors only: TV, radio, book,
+  sign, and NEWS texture (Black News archive, curfew, drones,
+  civic banks, volunteer centers), a police rejection loop plus
+  community archive copies (Center, Mart, bank, daycare,
+  Rangers, HQ), the Gary witness arc plus the Game Corner,
+  Hideout, and Silph money trail, a Mansion journal and Cerulean
+  Cave Mewtwo alibi timestamps, gym testimony nodes 1 to 8, and
+  an Elite Four archive clerk. Mewtwo is the scapegoat, not the
+  controller. The evidence is concrete: payments, forged orders,
+  planted evidence, copies preserved by neighbors.
+- v0.5.3.9 survival: 4 campfires (Route 25, 10, 12, 18; rest
+  heal plus save prompt), 3 police checkpoints (the first is a
+  free first-night lesson, then badge ID, a 500 fine, and an
+  inspection battle), Rocket night ambushes on Route 3, 12, and
+  20 that progress (first a weak lesson at Lv10, later Lv50 to
+  52), and a safe house with rent (Celadon landlord, 5000
+  deposit, 1000 rent every 5 rests; overdue locks the heal only,
+  no softlock). An optional same-save hardcore toggle sits at the
+  Pallet Difficulty Desk (whiteout tax); it is a desk toggle you
+  can ignore, not a selling point. No phone, gear, or food and
+  hunger systems. FireRed has no clock, so night progression is
+  flag, badge, and counter based, and the dialogue says so.
+- Proof: `images/v0539-combined-montage.png` (locked purple
+  Charizard cover, dystopia TV archive, Jenny not-enough, gym
+  testimony pay stub, Gary Silph payment, Mewtwo journal
+  July 10 18:02, campfire rest, checkpoint first-night lesson,
+  BLACK ROCKET NIGHTGOON battle, safe-house rent). Full detail:
+  `docs/V0538-V0539-MERGE-RECEIPT.md`, index
+  `docs/V0539-PROOF.md`.
 
 ### v0.5.3.7: Eevee form shift, BANANASAUR and HEARTTHROB megas, Lavender plum
 
@@ -623,6 +666,16 @@ trip byte-identical. Everything from v0.5.3.6 is included.
 
 ## Known limits, honest list
 
+- v0.5.3.8 and v0.5.3.9: the merged build was not re-driven in
+  the emulator end to end. Lane frames come from lane builds on
+  v0.5.3.7; the merge is byte-disjoint with 0 conflicts.
+  Testimony and archive text is flavor evidence: no quest flags,
+  items, or battles hang off it. The checkpoint 2 fine path and
+  the safe-house first-deposit success are not screenshot-proven.
+  Route 20 ambush dialogue is proven; its battle shots were lost
+  in capture. The campfire visual is a Camper NPC; FireRed has
+  no campfire sprite in its graphics. The hardcore desk toggle is
+  optional and same-save; whether it stays is Git-FED's call.
 - v0.5.3.7 Eevee: only Eevee to Vaporeon to Eevee proven live
   end to end on the merged ROM. Jolteon/Flareon/Espeon/Umbreon
   shifts use the same code path and form table but were not
@@ -730,6 +783,27 @@ trip byte-identical. Everything from v0.5.3.6 is included.
   copy, byte-identical to its internal build.
 
 ## Changelog
+
+### v0.5.3.9
+
+Patch `pokemon-muse-v0.5.3.9.ips`, 2,990,430 bytes, SHA256 c11ab802a41ced12ecfd8ea556fed4889103ecd40d3dcf15e9ca6e8197689c1f.
+Standalone clean-to-v0.5.3.9, do not stack on v0.5.3.8, v0.5.3.7,
+or any lane patch. Start a new game. Dystopia plus survival:
+campfires, police checkpoints, Rocket night ambushes, safe house
+with rent, and an optional same-save hardcore toggle at the
+Pallet Difficulty Desk. 27,923 bytes changed vs v0.5.3.7 across
+both steps, 0 merge conflicts. Detail
+`docs/V0538-V0539-MERGE-RECEIPT.md`. Patch only, no ROM.
+
+### v0.5.3.8
+
+Patch `pokemon-muse-v0.5.3.8.ips`, 2,977,496 bytes, SHA256 9d3c63a684b350fd0b9f176e2e8cc2424a963f607bb411f7e840cd96a4dfcfbb.
+Standalone clean-to-v0.5.3.8, do not stack on v0.5.3.7 or any lane
+patch. Start a new game. Dystopia interiors: Black News archive
+texture, police rejection loop and community archive copies, Gary
+witness arc and money trail, Mewtwo alibi timestamps, gym
+testimony 1 to 8. Mewtwo is the scapegoat, not the controller.
+Patch only, no ROM.
 
 ### v0.5.3.7
 

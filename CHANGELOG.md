@@ -11,6 +11,50 @@ new version; do not reuse saves from the unpatched game or an older version.
 
 ## [Unreleased]
 
+## [0.5.3.9] - 2026-12-27
+
+Patch: `pokemon-muse-v0.5.3.9.ips`, 2,990,430 bytes, SHA256
+`c11ab802a41ced12ecfd8ea556fed4889103ecd40d3dcf15e9ca6e8197689c1f`.
+Standalone clean-to-v0.5.3.9 patch; do not stack on v0.5.3.8,
+v0.5.3.7, or any lane patch. Start a new game. Dystopia plus
+survival, current version. Survival: 4 campfires (Route 25, 10,
+12, 18; rest heal plus save prompt), 3 police checkpoints (first
+a free first-night lesson, then badge ID, 500 fine, inspection
+battle), Rocket night ambushes on Route 3, 12, and 20 that
+progress (first weak lesson Lv10, later Lv50 to 52), safe house
+with rent (Celadon landlord, 5000 deposit, 1000 rent every 5
+rests, overdue locks heal only, no softlock), and an optional
+same-save hardcore toggle at the Pallet Difficulty Desk
+(whiteout tax), a desk toggle, not a selling point. No phone,
+gear, or food and hunger systems. No clock in FireRed: night
+progression is flag, badge, and counter based and dialogue says
+so. 27,923 bytes changed vs v0.5.3.7 across the v0.5.3.8 and
+v0.5.3.9 steps, 0 merge conflicts, Flips round trip
+byte-identical. Merged build not re-driven in the emulator end
+to end; lane frames are from lane builds on v0.5.3.7. Full
+detail `docs/V0538-V0539-MERGE-RECEIPT.md`, montage
+`images/v0539-combined-montage.png`, index
+`docs/V0539-PROOF.md`. Patch only, no ROM.
+
+## [0.5.3.8] - 2026-12-27
+
+Patch: `pokemon-muse-v0.5.3.8.ips`, 2,977,496 bytes, SHA256
+`9d3c63a684b350fd0b9f176e2e8cc2424a963f607bb411f7e840cd96a4dfcfbb`.
+Standalone clean-to-v0.5.3.8 patch; do not stack on v0.5.3.7 or
+any lane patch. Start a new game. Dystopia, existing interiors
+only: TV, radio, book, sign, and NEWS texture (Black News
+archive, curfew, drones, civic banks, volunteer centers),
+police rejection loop plus community archive copies (Center,
+Mart, bank, daycare, Rangers, HQ), Gary witness arc plus Game
+Corner, Hideout, and Silph money trail, Mansion journal and
+Cerulean Cave Mewtwo alibi timestamps, gym testimony nodes 1 to
+8 plus Elite Four archive clerk. Mewtwo is the scapegoat, not
+the controller; evidence is payments, forged orders, planted
+evidence, and copies preserved by neighbors. Testimony and
+archive text is flavor evidence: no quest flags, items, or
+battles. Flips round trip byte-identical. Full detail
+`docs/V0538-V0539-MERGE-RECEIPT.md`. Patch only, no ROM.
+
 ## [0.5.3.7] - 2026-12-27
 
 Patch: `pokemon-muse-v0.5.3.7.ips`, 2,961,582 bytes, SHA256
